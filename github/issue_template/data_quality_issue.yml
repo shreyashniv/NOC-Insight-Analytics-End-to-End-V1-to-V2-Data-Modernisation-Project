@@ -1,0 +1,7 @@
+name: Data Quality Issue
+description: Report data issues
+
+body:
+  - type: textarea
+    attributes:
+      label: Issue description

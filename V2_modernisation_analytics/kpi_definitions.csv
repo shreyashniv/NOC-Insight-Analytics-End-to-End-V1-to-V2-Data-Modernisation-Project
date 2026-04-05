@@ -1,0 +1,6 @@
+kpi_name,definition,calculation,importance
+Total Tickets,Total incidents recorded,COUNT(ticket_id),Baseline metric
+Critical Incidents,High priority tickets,SUM(critical_flag),Operational urgency
+Risk Incidents,Security/data loss tickets,SUM(risk_flag),Business risk
+Avg Downtime,Average downtime per incident,AVG(downtime_min),Impact measurement
+High Impact Incidents,Large customer impact,SUM(high_impact_flag),Customer experience
