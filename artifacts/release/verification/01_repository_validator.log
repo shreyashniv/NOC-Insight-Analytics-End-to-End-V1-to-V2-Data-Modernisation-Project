@@ -1,0 +1,41 @@
+command: '<python>' -B tools/validate_repository.py --root ./. --regenerating-release-evidence --json --report ./artifacts/validation/repository_integrity.json
+working_directory: .
+exit_code: 0
+
+[stdout]
+{
+  "finding_count": 0,
+  "findings": [],
+  "overall_status": "PASS",
+  "repository_root": ".",
+  "schema_version": "1.0.0",
+  "statistics": {
+    "candidate_files": 297,
+    "check_groups": 11,
+    "checksum_entries": 53,
+    "comparisons_successful_runs": 1,
+    "csv_files": 44,
+    "dashboard_preview_images": 8,
+    "fixture_rows": 32,
+    "json_compatible_yaml_files": 10,
+    "json_files": 26,
+    "jsonl_files": 4,
+    "log_index_entries": 32,
+    "mapping_rows": 135,
+    "mermaid_blocks": 11,
+    "parity_declarations": 10,
+    "power_bi_files": 26,
+    "rendered_diagrams": 11,
+    "required_paths": 92,
+    "safety_files": 249,
+    "sample_files": 3,
+    "toml_files": 2,
+    "v1_successful_runs": 1,
+    "v2_successful_runs": 1,
+    "workflow_files": 5
+  },
+  "validation_mode": "full"
+}
+
+[stderr]
+

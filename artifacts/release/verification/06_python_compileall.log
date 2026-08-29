@@ -1,0 +1,9 @@
+command: '<python>' -B -m compileall -q -f shared V1_operational_baseline/scripts V1_operational_baseline/tests V2_modernisation_analytics/src V2_modernisation_analytics/tests comparison/scripts comparison/tests tools
+working_directory: <temporary-source-mirror>
+exit_code: 0
+
+[stdout]
+
+
+[stderr]
+

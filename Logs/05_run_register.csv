@@ -1,4 +1,0 @@
-run_id,date,task,status
-1,2026-03-20,data_cleaning,success
-2,2026-03-21,feature_engineering,success
-3,2026-03-22,sql_analysis,success

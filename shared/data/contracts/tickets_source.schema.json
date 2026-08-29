@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/noc-insight/contracts/tickets-source/v2.0.0",
+  "title": "NOC Insight canonical synthetic ticket source row",
+  "description": "Ticket-grain source contract shared by the reconstructed V1 baseline and V2 modernisation. The committed fixture is deterministic synthetic training data, never production data.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "ticket_id", "opened_at_utc", "resolved_at_utc", "region", "site",
+    "product_area", "priority", "status", "category", "root_cause",
+    "owning_team", "source_channel", "customer_tier", "downtime_minutes",
+    "customers_affected", "error_rate_pct", "response_minutes",
+    "resolution_minutes", "sla_target_minutes", "customer_sentiment",
+    "security_incident_flag", "data_loss_flag", "source_system"
+  ],
+  "properties": {
+    "ticket_id": {"type": "string", "pattern": "^NOC-[0-9]{6}$", "description": "Stable unique ticket identifier and row-grain key."},
+    "opened_at_utc": {"type": "string", "format": "date-time", "description": "UTC ticket-open timestamp in ISO 8601 form."},
+    "resolved_at_utc": {"type": ["string", "null"], "format": "date-time", "description": "UTC resolution timestamp; null for unresolved tickets."},
+    "region": {"type": "string", "enum": ["North", "South", "East", "West"]},
+    "site": {"type": "string", "pattern": "^[A-Z]{3}-[0-9]{2}$"},
+    "product_area": {"type": "string", "enum": ["Core Network", "Mobile", "Broadband", "Cloud"], "description": "Governed product area; not a service field."},
+    "priority": {"type": "string", "enum": ["P1", "P2", "P3", "P4"]},
+    "status": {"type": "string", "enum": ["Open", "In Progress", "Resolved", "Closed"]},
+    "category": {"type": "string", "enum": ["Availability", "Performance", "Connectivity", "Capacity"]},
+    "root_cause": {"type": ["string", "null"], "enum": ["Hardware", "Software", "Configuration", "Carrier", null], "description": "Null while a cause is not yet confirmed."},
+    "owning_team": {"type": "string", "enum": ["Core Ops", "Mobile Ops", "Access Ops", "Cloud Ops"]},
+    "source_channel": {"type": "string", "enum": ["Monitoring", "Service Desk", "Customer Portal", "Field Operations"]},
+    "customer_tier": {"type": "string", "enum": ["Standard", "Business", "Enterprise"]},
+    "downtime_minutes": {"type": "number", "minimum": 0, "maximum": 1440},
+    "customers_affected": {"type": "integer", "minimum": 0},
+    "error_rate_pct": {"type": "number", "minimum": 0, "maximum": 100},
+    "response_minutes": {"type": "number", "minimum": 0},
+    "resolution_minutes": {"type": ["number", "null"], "minimum": 0, "description": "Null for unresolved tickets."},
+    "sla_target_minutes": {"type": "number", "exclusiveMinimum": 0},
+    "customer_sentiment": {"type": "string", "enum": ["Negative", "Neutral", "Positive"]},
+    "security_incident_flag": {"type": "boolean"},
+    "data_loss_flag": {"type": "boolean"},
+    "source_system": {"type": "string", "const": "synthetic_noc_lab"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"status": {"enum": ["Resolved", "Closed"]}}},
+      "then": {"properties": {"resolved_at_utc": {"type": "string"}, "resolution_minutes": {"type": "number"}}}
+    },
+    {
+      "if": {"properties": {"status": {"enum": ["Open", "In Progress"]}}},
+      "then": {"properties": {"resolved_at_utc": {"type": "null"}, "resolution_minutes": {"type": "null"}}}
+    }
+  ],
+  "x-contract-version": "2.0.0",
+  "x-data-classification": "SYNTHETIC_PUBLIC_TRAINING",
+  "x-grain": "one row per ticket_id",
+  "x-csv-null-values": [""],
+  "x-v1-shared-fields": ["ticket_id", "region", "product_area", "priority", "downtime_minutes", "customers_affected"],
+  "x-v2-derived-fields": ["incident_type", "risk_flag", "critical_flag", "high_impact_flag", "incident_severity", "impact_score", "day_of_week", "sla_met_flag", "resolution_hours"]
+}

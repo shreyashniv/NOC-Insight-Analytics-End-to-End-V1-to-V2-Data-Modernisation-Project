@@ -1,0 +1,65 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [],
+  "dependencies": [
+    {
+      "dependsOn": [],
+      "ref": "pkg:pypi/noc-insight-analytics@2.0.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "bom-ref": "pkg:pypi/noc-insight-analytics@2.0.0",
+      "description": "Deterministic V1-to-V2 NOC analytics reference implementation using synthetic data.",
+      "group": "repository-reference-implementation",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "noc-insight-analytics",
+      "properties": [
+        {
+          "name": "noc-insight:runtime",
+          "value": "Python >=3.11 standard library"
+        },
+        {
+          "name": "noc-insight:third-party-runtime-dependency-count",
+          "value": "0"
+        },
+        {
+          "name": "noc-insight:data-classification",
+          "value": "SYNTHETIC_PUBLIC_TRAINING"
+        },
+        {
+          "name": "noc-insight:v2-run-id",
+          "value": "v2-release-20260819-008"
+        }
+      ],
+      "purl": "pkg:pypi/noc-insight-analytics@2.0.0",
+      "type": "application",
+      "version": "2.0.0"
+    },
+    "properties": [
+      {
+        "name": "noc-insight:dependency-scope-note",
+        "value": "No third-party runtime dependencies are declared. setuptools is a build-system requirement only and is not needed to execute the repository directly."
+      }
+    ],
+    "timestamp": "2026-08-19T07:37:56.312182Z",
+    "tools": {
+      "components": [
+        {
+          "name": "Python standard library release-evidence generator",
+          "type": "application",
+          "version": "3.12.13"
+        }
+      ]
+    }
+  },
+  "serialNumber": "urn:uuid:14a0ef49-b263-551d-9e6f-ea25109e17de",
+  "specVersion": "1.5",
+  "version": 1
+}

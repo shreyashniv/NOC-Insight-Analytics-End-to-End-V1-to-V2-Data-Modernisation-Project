@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0.0",
+  "register_id": "noc-approved-differences-1.0.0",
+  "policy": "An approval must match one scope, rule_id, and exact key; contain a rationale and role; and remain unexpired.",
+  "approvals": []
+}
+

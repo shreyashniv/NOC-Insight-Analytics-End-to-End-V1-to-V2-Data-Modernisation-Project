@@ -1,0 +1,30 @@
+{
+  "ruleset_id": "noc-insight-v2-data-quality",
+  "version": "2.0.0",
+  "execution_policy": "fail_closed",
+  "severity_policy": {
+    "BLOCKER": "Stop publication immediately.",
+    "HIGH": "Stop publication unless a time-bound, approved exception exists.",
+    "MEDIUM": "Publish only with a quantified warning.",
+    "LOW": "Record contextual information."
+  },
+  "rules": [
+    {"rule_id": "ING-001", "severity": "BLOCKER", "description": "Source exists, is non-empty and parses completely."},
+    {"rule_id": "ING-002", "severity": "BLOCKER", "description": "Source manifest records hash, rows, columns and contract."},
+    {"rule_id": "CON-001", "severity": "BLOCKER", "description": "Curated rows match the exact ordered output contract."},
+    {"rule_id": "CON-002", "severity": "BLOCKER", "description": "Unexpected source columns are rejected until the contract is versioned."},
+    {"rule_id": "KEY-001", "severity": "BLOCKER", "description": "ticket_id is populated."},
+    {"rule_id": "KEY-002", "severity": "BLOCKER", "description": "ticket_id is unique at ticket grain."},
+    {"rule_id": "DOM-001", "severity": "BLOCKER", "description": "Governed domains contain only approved values."},
+    {"rule_id": "DOM-002", "severity": "BLOCKER", "description": "Boolean fields are typed Booleans."},
+    {"rule_id": "NUM-001", "severity": "BLOCKER", "description": "Numeric values fall within declared bounds."},
+    {"rule_id": "TIME-001", "severity": "BLOCKER", "description": "UTC timestamps parse and chronology is valid."},
+    {"rule_id": "TIME-003", "severity": "HIGH", "description": "Terminal status and resolution timestamp agree."},
+    {"rule_id": "DER-001", "severity": "HIGH", "description": "Derived fields recompute exactly."},
+    {"rule_id": "LIN-001", "severity": "BLOCKER", "description": "Source equals accepted plus rejected rows."},
+    {"rule_id": "TRN-001", "severity": "BLOCKER", "description": "No source row fails typed transformation."},
+    {"rule_id": "PRIV-001", "severity": "BLOCKER", "description": "Curated values contain no credential-like material."},
+    {"rule_id": "REF-001", "severity": "BLOCKER", "description": "Every warehouse foreign key resolves."},
+    {"rule_id": "REC-001", "severity": "BLOCKER", "description": "Curated and warehouse rows reconcile."}
+  ]
+}

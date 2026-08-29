@@ -1,0 +1,9 @@
+command: '<python>' -B V1_operational_baseline/scripts/run_baseline.py --verify-only
+working_directory: .
+exit_code: 0
+
+[stdout]
+PASS: frozen V1 identity, 32 rows, SQL, and expected results verified
+
+[stderr]
+

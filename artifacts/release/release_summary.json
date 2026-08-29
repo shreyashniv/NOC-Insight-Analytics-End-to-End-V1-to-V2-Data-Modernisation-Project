@@ -1,0 +1,101 @@
+{
+  "artifact_type": "machine-generated-release-summary",
+  "comparison": {
+    "checks_failed": 0,
+    "checks_not_applicable": 4,
+    "checks_not_evaluated": 0,
+    "checks_passed": 288,
+    "parity_rule_count": 10
+  },
+  "dashboard": {
+    "operating_mode": "local_static_file_reference",
+    "page_count": 8,
+    "power_bi_artifact_claim": false,
+    "production_realtime_claim": false,
+    "visual_count": 24
+  },
+  "data_quality": {
+    "accepted_rows": 32,
+    "blocker_count": 0,
+    "overall_status": "PASS",
+    "rejected_rows": 0,
+    "row_reconciliation_difference": 0,
+    "rule_count": 17,
+    "source_rows": 32,
+    "status_counts": {
+      "PASS": 17
+    }
+  },
+  "generated_at_utc": "2026-08-19T07:37:56.317178Z",
+  "limitations": [
+    "All published analytical evidence uses a deterministic synthetic 32-row fixture, not production telemetry.",
+    "The Power BI material is a verified static build specification; no fabricated PBIX binary is claimed.",
+    "The dashboard is a local static reference and is not a production real-time service.",
+    "The V1 baseline is declared/reconstructed and is not proof of historical production deployment."
+  ],
+  "overall_status": "PASS",
+  "portable_release_files": {
+    "analytical_workbook": {
+      "bytes": 29528,
+      "path": "artifacts/release/NOC_Insight_Analytical_Evidence_Workbook.xlsx",
+      "sha256": "2ab65765b029d8388d445f6d1d6190377e1aa366ffcfbfd31b8b6e18c4641f03",
+      "worksheet_count": 7
+    },
+    "sbom": {
+      "format": "CycloneDX 1.5",
+      "path": "artifacts/release/SBOM.cdx.json",
+      "sha256": "075357be89e7c60bc1c188cb04009ab040e9205a8f871ca022356ddfcac76680"
+    },
+    "screenshot_manifest": {
+      "path": "artifacts/release/screenshot_manifest.json",
+      "sha256": "f3c2436274652defdccef012e473a7e4c7fa6fe9316127b9180888d0f0ff5b30"
+    },
+    "verification_summary": {
+      "path": "artifacts/release/verification/verification_summary.json",
+      "sha256": "4ef81a549cf4ada5f7af5468e9e70f269827b739d88228612baa529bbf8230da"
+    }
+  },
+  "presentation_evidence": {
+    "html_dashboard_preview_count": 8,
+    "html_dashboard_visual_manifest": {
+      "path": "V2_modernisation_analytics/bi/screenshots/html_reference/visual_manifest.csv",
+      "power_bi_artifact_claim": false,
+      "sha256": "e5b3b10b5ce0e4017f97d5249bb7f9d0bcc6640b0c68887f994226277d263103"
+    },
+    "log_index": {
+      "path": "logs/LOG_INDEX.csv",
+      "sha256": "b93ea3a035f29923b965e3db9c2aa4e4521176e19c8f1f479a0245adda0ee8d6"
+    },
+    "log_index_entry_count": 32,
+    "mermaid_diagram_count": 11,
+    "mermaid_render_manifest": {
+      "path": "docs/diagrams/render_manifest.csv",
+      "sha256": "bc55456f9745ba27456b22aefaba94c4a5c2b7a435681493d5c952ee738f61f7"
+    }
+  },
+  "release_identity": {
+    "audited_source_snapshot_commit": "1b5643fa72e34bde75faa17321728bc232551824",
+    "comparison_id": "cmp-b0628ba8e08ebee1",
+    "name": "NOC Insight Analytics V1-to-V2 Professional Reference Repository",
+    "v1_run_id": "v1-cfee4c8526de45b0",
+    "v2_run_id": "v2-release-20260819-008",
+    "version": "2.0.0"
+  },
+  "schema_version": "1.0.0",
+  "status_gates": {
+    "comparison": "PASS",
+    "data_quality": "PASS",
+    "repository_integrity": "PASS",
+    "v1": "PASS",
+    "v2": "PASS",
+    "verification": "PASS"
+  },
+  "truth_statement": "This release is a reproducible, dependency-free reference implementation and evidence pack. Its synthetic-data and deployment limitations remain explicit.",
+  "verification": {
+    "checks_failed": 0,
+    "checks_passed": 11,
+    "tests_expected": 70,
+    "tests_passed": 70,
+    "validator_findings": 0
+  }
+}

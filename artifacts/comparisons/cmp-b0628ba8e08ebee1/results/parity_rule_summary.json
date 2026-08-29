@@ -1,0 +1,126 @@
+{
+  "comparison_id": "cmp-b0628ba8e08ebee1",
+  "rules": [
+    {
+      "approved_difference_count": 0,
+      "description": "Approved V1 commit, manifest, input and expected-result identity",
+      "evidence_file": "results/par_001.csv",
+      "fail_count": 0,
+      "not_applicable_count": 0,
+      "pass_count": 6,
+      "result_count": 6,
+      "rule_id": "PAR-001",
+      "severity": "BLOCKER",
+      "status": "PASS"
+    },
+    {
+      "approved_difference_count": 0,
+      "description": "Same immutable source cohort or tested cohort bridge",
+      "evidence_file": "results/par_002.csv",
+      "fail_count": 0,
+      "not_applicable_count": 0,
+      "pass_count": 3,
+      "result_count": 3,
+      "rule_id": "PAR-002",
+      "severity": "BLOCKER",
+      "status": "PASS"
+    },
+    {
+      "approved_difference_count": 0,
+      "description": "Unambiguous ticket grain, key and mapped relationship",
+      "evidence_file": "results/par_003.csv",
+      "fail_count": 0,
+      "not_applicable_count": 0,
+      "pass_count": 10,
+      "result_count": 10,
+      "rule_id": "PAR-003",
+      "severity": "BLOCKER",
+      "status": "PASS"
+    },
+    {
+      "approved_difference_count": 0,
+      "description": "Source, accepted and rejected population bridge",
+      "evidence_file": "results/par_004.csv",
+      "fail_count": 0,
+      "not_applicable_count": 0,
+      "pass_count": 4,
+      "result_count": 4,
+      "rule_id": "PAR-004",
+      "severity": "BLOCKER",
+      "status": "PASS"
+    },
+    {
+      "approved_difference_count": 0,
+      "description": "Six normalised shared fields agree by safe ticket ID",
+      "evidence_file": "results/par_005.csv",
+      "fail_count": 0,
+      "not_applicable_count": 0,
+      "pass_count": 192,
+      "result_count": 192,
+      "rule_id": "PAR-005",
+      "severity": "BLOCKER",
+      "status": "PASS"
+    },
+    {
+      "approved_difference_count": 0,
+      "description": "Retained KPI values agree within declared tolerance",
+      "evidence_file": "results/par_006.csv",
+      "fail_count": 0,
+      "not_applicable_count": 0,
+      "pass_count": 29,
+      "result_count": 29,
+      "rule_id": "PAR-006",
+      "severity": "BLOCKER",
+      "status": "PASS"
+    },
+    {
+      "approved_difference_count": 0,
+      "description": "Intended corrections have approved decision and both-value evidence",
+      "evidence_file": "results/par_007.csv",
+      "fail_count": 0,
+      "not_applicable_count": 0,
+      "pass_count": 4,
+      "result_count": 4,
+      "rule_id": "PAR-007",
+      "severity": "BLOCKER",
+      "status": "PASS"
+    },
+    {
+      "approved_difference_count": 0,
+      "description": "Changed classifications have transition matrix and safe affected IDs",
+      "evidence_file": "results/par_008.csv",
+      "fail_count": 0,
+      "not_applicable_count": 0,
+      "pass_count": 13,
+      "result_count": 13,
+      "rule_id": "PAR-008",
+      "severity": "HIGH",
+      "status": "PASS"
+    },
+    {
+      "approved_difference_count": 0,
+      "description": "Dashboard pages and measures reconcile to honest inventories",
+      "evidence_file": "results/par_009.csv",
+      "fail_count": 0,
+      "not_applicable_count": 4,
+      "pass_count": 13,
+      "result_count": 17,
+      "rule_id": "PAR-009",
+      "severity": "BLOCKER",
+      "status": "PASS"
+    },
+    {
+      "approved_difference_count": 0,
+      "description": "Every in-scope V1 component has exactly one complete treatment",
+      "evidence_file": "results/par_010.csv",
+      "fail_count": 0,
+      "not_applicable_count": 0,
+      "pass_count": 14,
+      "result_count": 14,
+      "rule_id": "PAR-010",
+      "severity": "BLOCKER",
+      "status": "PASS"
+    }
+  ],
+  "schema_version": "2.0.0"
+}

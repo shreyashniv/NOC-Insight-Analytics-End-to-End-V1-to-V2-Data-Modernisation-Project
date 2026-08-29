@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NOC Insight Analytics — Executive Portfolio</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f7f9ff;
+      --muted: #aeb9d2;
+      --navy: #07101f;
+      --panel: rgba(18, 31, 55, .88);
+      --line: rgba(174, 197, 236, .16);
+      --cyan: #54d8ff;
+      --blue: #5d7cff;
+      --violet: #9e7cff;
+      --green: #53e0a1;
+      --amber: #ffcc70;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 10% 0%, rgba(84, 216, 255, .15), transparent 30rem),
+        radial-gradient(circle at 92% 18%, rgba(158, 124, 255, .17), transparent 34rem),
+        var(--navy);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    a { color: var(--cyan); }
+    a:focus-visible { outline: 3px solid var(--amber); outline-offset: 4px; }
+    .shell { width: min(1180px, calc(100% - 2rem)); margin: 0 auto; }
+    header { padding: 5.5rem 0 3rem; text-align: center; }
+    .eyebrow { color: var(--cyan); font-size: .78rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
+    h1 { margin: .65rem auto 1rem; max-width: 900px; font-size: clamp(2.6rem, 7vw, 5.7rem); line-height: .95; letter-spacing: -.055em; }
+    .lede { max-width: 790px; margin: 0 auto; color: var(--muted); font-size: clamp(1rem, 2vw, 1.25rem); }
+    .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .8rem; margin-top: 2rem; }
+    .button { padding: .8rem 1rem; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; background: rgba(255,255,255,.04); }
+    .button.primary { color: #07101f; background: linear-gradient(135deg, var(--cyan), #9cf6d0); border: 0; font-weight: 800; }
+    .hero-frame { position: relative; margin: 1.8rem auto 0; padding: .55rem; border: 1px solid var(--line); border-radius: 1.3rem; background: linear-gradient(135deg, rgba(84,216,255,.15), rgba(158,124,255,.14)); box-shadow: 0 35px 80px rgba(0,0,0,.38); }
+    .hero-frame img { display: block; width: 100%; border-radius: .9rem; }
+    .truth { margin: 1rem 0 0; color: var(--muted); font-size: .84rem; }
+    section { padding: 2.6rem 0; }
+    h2 { margin: 0 0 .65rem; font-size: clamp(1.65rem, 4vw, 2.5rem); letter-spacing: -.035em; }
+    .intro { color: var(--muted); max-width: 760px; margin: 0 0 1.4rem; }
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: .9rem; }
+    .stat, .card { border: 1px solid var(--line); border-radius: 1rem; background: var(--panel); }
+    .stat { padding: 1.15rem; min-height: 132px; }
+    .stat b { display: block; margin-bottom: .35rem; font-size: clamp(1.45rem, 3vw, 2.25rem); color: var(--green); }
+    .stat span { color: var(--muted); font-size: .88rem; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+    .card { overflow: hidden; }
+    .card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+    .card-copy { padding: 1rem 1.05rem 1.15rem; }
+    .card-copy strong { display: block; font-size: 1.02rem; }
+    .card-copy span { color: var(--muted); font-size: .88rem; }
+    .architecture { display: grid; grid-template-columns: 1.4fr .8fr; gap: 1rem; align-items: stretch; }
+    .architecture img { display: block; width: 100%; height: 100%; min-height: 330px; object-fit: contain; padding: .7rem; border: 1px solid var(--line); border-radius: 1rem; background: rgba(255,255,255,.95); }
+    .stack { display: grid; gap: .8rem; }
+    .step { padding: 1rem; border-left: 4px solid var(--blue); background: var(--panel); border-radius: .2rem 1rem 1rem .2rem; }
+    .step:nth-child(2) { border-color: var(--violet); }
+    .step:nth-child(3) { border-color: var(--green); }
+    .step b { display: block; margin-bottom: .2rem; }
+    .step span { color: var(--muted); font-size: .9rem; }
+    .boundary { padding: 1.1rem 1.2rem; border: 1px solid rgba(255,204,112,.35); border-radius: 1rem; background: rgba(255,204,112,.07); color: #f7dfb1; }
+    footer { padding: 2rem 0 4rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+    @media (max-width: 840px) {
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .architecture { grid-template-columns: 1fr; }
+      header { padding-top: 3.5rem; }
+    }
+    @media (max-width: 560px) { .grid, .stats { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <div class="eyebrow">V1 → V2 · governed analytics modernisation</div>
+    <h1>Operational clarity, with evidence built in.</h1>
+    <p class="lede">A portfolio case study that carries a declared NOC reporting baseline into a governed analytical product—and independently proves that the retained meaning survived the journey.</p>
+    <nav class="actions" aria-label="Primary portfolio routes">
+      <a class="button primary" href="../../artifacts/release/dashboard/index.html">Open dashboard</a>
+      <a class="button" href="README.md">Read case study</a>
+      <a class="button" href="../../EVIDENCE_INDEX.md">Follow evidence</a>
+      <a class="button" href="../diagrams/gallery.md">See diagrams</a>
+    </nav>
+    <figure class="hero-frame">
+      <img src="../../V2_modernisation_analytics/bi/screenshots/html_reference/01_executive_overview.png" alt="Executive Overview page of the verified local HTML dashboard">
+    </figure>
+    <p class="truth">Verified local HTML dashboard on deterministic synthetic data · Power BI design reference · no PBIX, live feed or production claim</p>
+  </header>
+
+  <main>
+    <section class="shell" aria-labelledby="proof-heading">
+      <div class="eyebrow">Current committed release</div>
+      <h2 id="proof-heading">Proof before promise</h2>
+      <p class="intro">The visible experience is backed by exact run identities, rule outcomes, independent parity, tests, manifests, logs and checksums.</p>
+      <div class="stats">
+        <div class="stat"><b>70 / 70</b><span>contract, V1, V2 and comparison tests passed</span></div>
+        <div class="stat"><b>17 / 17</b><span>executed V2 data-quality rules passed</span></div>
+        <div class="stat"><b>288 + 4 N/A</b><span>independent parity results with zero failures</span></div>
+        <div class="stat"><b>11 / 11</b><span>release-verification gates passed</span></div>
+      </div>
+    </section>
+
+    <section class="shell" aria-labelledby="story-heading">
+      <div class="eyebrow">Eight-screen decision story</div>
+      <h2 id="story-heading">From operating picture to release trust</h2>
+      <p class="intro">The report moves through workload, urgency, geography, service drivers, SLA, risk and the evidence that supports the release.</p>
+      <div class="grid">
+        <article class="card"><img src="../../V2_modernisation_analytics/bi/screenshots/html_reference/03_priority_and_severity.png" alt="Priority and Severity dashboard page"><div class="card-copy"><strong>Priority &amp; Severity</strong><span>Keep business priority and governed severity analytically distinct.</span></div></article>
+        <article class="card"><img src="../../V2_modernisation_analytics/bi/screenshots/html_reference/04_region_and_site.png" alt="Region and Site dashboard page"><div class="card-copy"><strong>Region &amp; Site</strong><span>Make all four regions and 16 governed sites reviewable.</span></div></article>
+        <article class="card"><img src="../../V2_modernisation_analytics/bi/screenshots/html_reference/06_sla_and_lifecycle.png" alt="SLA and Lifecycle dashboard page"><div class="card-copy"><strong>SLA &amp; Lifecycle</strong><span>Show denominator, attainment, duration shape and ownership.</span></div></article>
+        <article class="card"><img src="../../V2_modernisation_analytics/bi/screenshots/html_reference/08_data_quality_and_v1_v2_comparison.png" alt="Data Quality and V1-to-V2 Comparison dashboard page"><div class="card-copy"><strong>Quality &amp; V1→V2</strong><span>Put rule results, parity and input identity inside the experience.</span></div></article>
+      </div>
+    </section>
+
+    <section class="shell" aria-labelledby="architecture-heading">
+      <div class="eyebrow">Architecture with accountability</div>
+      <h2 id="architecture-heading">A complete path from source to decision</h2>
+      <p class="intro">V1 remains independently reproducible, V2 adds governed depth, and a separate comparison boundary verifies retained meaning.</p>
+      <div class="architecture">
+        <img src="../diagrams/rendered/01_current_implemented_repository.png" alt="Current implemented repository architecture">
+        <div class="stack">
+          <div class="step"><b>Preserve</b><span>Freeze the six-field V1 analytical meaning and expected results.</span></div>
+          <div class="step"><b>Modernise</b><span>Contract, transform, validate, publish, warehouse and present the expanded V2 model.</span></div>
+          <div class="step"><b>Prove</b><span>Compare exported V1 and V2 evidence independently, then verify and checksum the release.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell" aria-labelledby="boundary-heading">
+      <div class="eyebrow">Responsible portfolio boundary</div>
+      <h2 id="boundary-heading">Professional means knowing what not to claim</h2>
+      <div class="boundary">This repository proves a portable reference implementation against 32 deterministic synthetic tickets. It does not prove production scale, real customer impact, representative trend, streaming telemetry, a completed PBIX, Power BI Desktop refresh, Power BI Service deployment or live monitoring.</div>
+      <nav class="actions" aria-label="Closing portfolio routes">
+        <a class="button primary" href="business-question-map.md">Explore decisions</a>
+        <a class="button" href="reviewer-routes.md">Choose review route</a>
+        <a class="button" href="../../logs/README.md">Inspect logs</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell">NOC Insight Analytics · maintained offline portfolio composition · uses existing traceable repository assets and no external dependency</div>
+  </footer>
+</body>
+</html>

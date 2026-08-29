@@ -1,0 +1,18 @@
+{
+  "artifact_type": "machine-generated-current-evidence",
+  "distinct_ticket_ids": 32,
+  "event_rows": 56,
+  "expected_fact_rows": 32,
+  "fact_rows": 32,
+  "fact_run_ids": [
+    "v2-release-20260819-008"
+  ],
+  "foreign_key_violation_count": 0,
+  "foreign_key_violations": [],
+  "migrations_applied_in_this_run": [
+    "001_core_warehouse",
+    "002_analytical_views"
+  ],
+  "overall_status": "PASS",
+  "snapshot_rows": 32
+}

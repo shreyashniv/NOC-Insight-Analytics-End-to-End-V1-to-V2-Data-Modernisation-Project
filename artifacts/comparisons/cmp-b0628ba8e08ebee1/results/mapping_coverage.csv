@@ -1,0 +1,6 @@
+rule_id,mapping_file,exists,row_count,minimum_rows,has_v1_column,has_v2_column,has_status_column,sha256,status,approval_id
+MAP-001,component-mapping.csv,True,28,1,True,True,True,afb3ac9d97b5666f72ca49567328e564bbd710c5668ba7d61cbf8d6822d1e42e,PASS,
+MAP-001,schema-mapping.csv,True,36,6,True,True,True,d05adcac3a7739fa2f22d5417545172bc76b63863ac3e90abcf433e862746575,PASS,
+MAP-001,transformation-mapping.csv,True,23,1,True,True,True,fea8d72c75ce7fec384d7752f77ccef5e43218e7cfd8f3c5e8225d964eb7f4d5,PASS,
+MAP-001,kpi-mapping.csv,True,31,5,True,True,True,12debc4a2adb34f9b826a3d5ae3970c358553c93ebb4bf9ec6675bb45b93163e,PASS,
+MAP-001,dashboard-mapping.csv,True,17,1,True,True,True,c037c7fdebbb494ccd1e8bd4ace7d0a11cbbb7685fd320f80d84c5f6bfac61c2,PASS,

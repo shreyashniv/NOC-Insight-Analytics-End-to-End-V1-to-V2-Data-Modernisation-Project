@@ -1,0 +1,18 @@
+command: '<python>' -B -m unittest discover -s shared/tests -v
+working_directory: .
+exit_code: 0
+
+[stdout]
+
+
+[stderr]
+test_checksums_bind_contract_and_fixture (test_source_contract.SourceContractTests.test_checksums_bind_contract_and_fixture) ... ok
+test_contract_and_fixture_have_exact_columns (test_source_contract.SourceContractTests.test_contract_and_fixture_have_exact_columns) ... ok
+test_generator_verify_mode_passes_without_writing (test_source_contract.SourceContractTests.test_generator_verify_mode_passes_without_writing) ... ok
+test_lifecycle_nulls_are_consistent (test_source_contract.SourceContractTests.test_lifecycle_nulls_are_consistent) ... ok
+test_ticket_grain_and_shared_values (test_source_contract.SourceContractTests.test_ticket_grain_and_shared_values) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.149s
+
+OK

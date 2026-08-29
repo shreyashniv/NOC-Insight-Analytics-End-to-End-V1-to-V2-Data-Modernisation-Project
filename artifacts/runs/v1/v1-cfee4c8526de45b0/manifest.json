@@ -1,0 +1,35 @@
+{
+  "artifact_type": "machine-generated-current-evidence",
+  "audited_source_snapshot_commit": "1b5643fa72e34bde75faa17321728bc232551824",
+  "baseline_manifest_sha256": "6723c239eabfc16600488ea3ccccb684cabe71019b57db851ecfd475d342c688",
+  "baseline_status": "DECLARED_RECONSTRUCTED",
+  "baseline_version": "1.0.0-declared-reconstructed",
+  "created_at_utc": "2026-08-18T00:47:46Z",
+  "limitations": [
+    "Synthetic fixture",
+    "No proof of historical production deployment",
+    "Six-field analytical scope only"
+  ],
+  "outputs": {
+    "data/baseline.sqlite3": "6ff24d80b32039d49cf61740dcf7a0cc748ca2c8b3b4ca5f73d0387bd3b99123",
+    "data/tickets_projection.csv": "328697e886a8b295082559bd7a73bfda558600a6228498addea4401be6ada372",
+    "results/grouped_results.csv": "69192759e7b0df7611fc41e7829fd00a860a3e25d39c75a8c1d50a176d6b7bc8",
+    "results/metric_results.csv": "a2ada9ba1aff5fb3f337218e834dcf130718de8057f67525c90bb92c1dec1f16"
+  },
+  "schema_version": "1.0.0",
+  "shared_fields": [
+    "ticket_id",
+    "region",
+    "product_area",
+    "priority",
+    "downtime_minutes",
+    "customers_affected"
+  ],
+  "source": {
+    "path": "shared/data/sample/canonical_ticket_snapshot.csv",
+    "row_count": 32,
+    "sha256": "2cec29afe3bc63f38d852aefd0f5ab2f3f4c4136837e5ca9c33f3308a5ddb257"
+  },
+  "status": "PASS",
+  "v1_run_id": "v1-cfee4c8526de45b0"
+}

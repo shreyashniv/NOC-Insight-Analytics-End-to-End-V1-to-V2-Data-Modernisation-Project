@@ -1,0 +1,4 @@
+rule_id,check,v1_value,v2_value,bridge_policy,status,approval_id,evidence
+PAR-002,source_sha256,2cec29afe3bc63f38d852aefd0f5ab2f3f4c4136837e5ca9c33f3308a5ddb257,2cec29afe3bc63f38d852aefd0f5ab2f3f4c4136837e5ca9c33f3308a5ddb257,Exact immutable source hash,PASS,,selected run manifests and row exports
+PAR-002,source_row_count,32,32,Manifest source population,PASS,,selected run manifests and row exports
+PAR-002,ticket_id_cohort_hash,d2c1a5a318ebacc03929f343b5a4a55fe20a5bbf45356d046ed91e999d46126f,d2c1a5a318ebacc03929f343b5a4a55fe20a5bbf45356d046ed91e999d46126f,Sorted ticket_id cohort,PASS,,selected run manifests and row exports

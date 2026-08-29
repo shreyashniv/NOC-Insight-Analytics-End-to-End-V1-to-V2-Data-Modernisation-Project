@@ -1,0 +1,82 @@
+{
+  "average_downtime_minutes": 21.5156,
+  "average_incident_severity": 31.0673,
+  "average_resolution_hours": 12.441,
+  "backlog_tickets": 8,
+  "by_opened_month": {
+    "2026-01": 32
+  },
+  "by_owning_team": {
+    "Access Ops": 8,
+    "Cloud Ops": 8,
+    "Core Ops": 8,
+    "Mobile Ops": 8
+  },
+  "by_priority": {
+    "P1": 8,
+    "P2": 8,
+    "P3": 8,
+    "P4": 8
+  },
+  "by_product_area": {
+    "Broadband": 8,
+    "Cloud": 8,
+    "Core Network": 8,
+    "Mobile": 8
+  },
+  "by_region": {
+    "East": 8,
+    "North": 8,
+    "South": 8,
+    "West": 8
+  },
+  "by_root_cause": {
+    "Carrier": 4,
+    "Configuration": 8,
+    "Hardware": 8,
+    "Software": 4,
+    "Unknown": 8
+  },
+  "by_site": {
+    "EST-01": 2,
+    "EST-02": 2,
+    "EST-03": 2,
+    "EST-04": 2,
+    "NTH-01": 2,
+    "NTH-02": 2,
+    "NTH-03": 2,
+    "NTH-04": 2,
+    "STH-01": 2,
+    "STH-02": 2,
+    "STH-03": 2,
+    "STH-04": 2,
+    "WST-01": 2,
+    "WST-02": 2,
+    "WST-03": 2,
+    "WST-04": 2
+  },
+  "by_status": {
+    "Closed": 8,
+    "In Progress": 4,
+    "Open": 4,
+    "Resolved": 16
+  },
+  "critical_count": 8,
+  "critical_rate": 0.25,
+  "customer_minutes_impacted": 2442397.5,
+  "customers_affected": 50910,
+  "high_impact_count": 3,
+  "high_impact_rate": 0.09375,
+  "metric_version": "2.0.0",
+  "opened_tickets": 32,
+  "p50_resolution_hours": 7.9167,
+  "p90_resolution_hours": 26.55,
+  "resolved_tickets": 24,
+  "risk_count": 16,
+  "risk_rate": 0.5,
+  "sla_compliance_rate": 0.6666666666666666,
+  "sla_eligible_count": 24,
+  "sla_met_count": 16,
+  "total_downtime_minutes": 688.5,
+  "total_tickets": 32
+}

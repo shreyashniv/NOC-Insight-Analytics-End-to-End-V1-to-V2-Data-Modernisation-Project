@@ -1,0 +1,18 @@
+rule_id,rule_version,dataset,severity,expected,observed,status,failure_count,safe_sample_ids,duration_ms
+ING-001,2.0.0,pipeline_evidence,BLOCKER,"Source exists, is non-empty and parses completely",parsed_rows=32,PASS,0,,0
+ING-002,2.0.0,pipeline_evidence,BLOCKER,"Source manifest contains hash, schema and population",sha256=2cec29afe3bc63f38d852aefd0f5ab2f3f4c4136837e5ca9c33f3308a5ddb257; rows=32; columns=23,PASS,0,,0
+CON-002,2.0.0,pipeline_evidence,BLOCKER,Source contains no unexpected columns,unexpected_columns=0,PASS,0,,0
+CON-001,2.0.0,curated_contract,BLOCKER,Curated rows match the exact ordered output contract,0 failing rows,PASS,0,,0
+KEY-001,2.0.0,tickets_curated,BLOCKER,ticket_id is populated,0 failing rows,PASS,0,,0
+KEY-002,2.0.0,tickets_curated,BLOCKER,ticket_id is unique at ticket grain,0 failing rows,PASS,0,,0
+DOM-001,2.0.0,tickets_curated,BLOCKER,Governed fields use declared domain values,0 failing rows,PASS,0,,0
+DOM-002,2.0.0,tickets_curated,BLOCKER,Boolean fields contain true or false,0 failing rows,PASS,0,,0
+NUM-001,2.0.0,tickets_curated,BLOCKER,Numeric values remain inside contract bounds,0 failing rows,PASS,0,,0
+TIME-001,2.0.0,tickets_curated,BLOCKER,Timestamps are valid UTC and resolution is not before opening,0 failing rows,PASS,0,,0
+TIME-003,2.0.0,tickets_curated,HIGH,Terminal tickets have resolution timestamps and non-terminal tickets do not,0 failing rows,PASS,0,,0
+DER-001,2.0.0,tickets_curated,HIGH,Derived fields recompute from transformation version 2.0.0,0 failing rows,PASS,0,,0
+LIN-001,2.0.0,row_bridge,BLOCKER,source rows = accepted rows + rejected rows,difference=0,PASS,0,,0
+TRN-001,2.0.0,quarantine,BLOCKER,No source rows fail typed transformation,0 failing rows,PASS,0,,0
+PRIV-001,2.0.0,tickets_curated,BLOCKER,Curated values contain no credential-like material,0 failing rows,PASS,0,,1
+REF-001,2.0.0,pipeline_evidence,BLOCKER,All warehouse foreign keys resolve,foreign_key_violations=0,PASS,0,,0
+REC-001,2.0.0,pipeline_evidence,BLOCKER,"Curated rows, fact rows and distinct ticket IDs reconcile",curated=32; facts=32; distinct=32,PASS,0,,0

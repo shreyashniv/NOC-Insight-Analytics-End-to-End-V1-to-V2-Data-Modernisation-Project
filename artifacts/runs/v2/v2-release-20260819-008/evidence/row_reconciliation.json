@@ -1,0 +1,9 @@
+{
+  "accepted_rows": 32,
+  "artifact_type": "machine-generated-current-evidence",
+  "difference": 0,
+  "overall_status": "PASS",
+  "rejected_rows": 0,
+  "source_rows": 32,
+  "v2_run_id": "v2-release-20260819-008"
+}

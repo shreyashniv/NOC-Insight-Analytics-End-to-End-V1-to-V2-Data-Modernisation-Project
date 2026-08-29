@@ -1,0 +1,11 @@
+rule_id,check,v1_value,v2_value,mapping_count,status,approval_id,evidence
+PAR-003,declared_grain,one row per ticket_id,one row per ticket_id,1,PASS,,BASELINE_MANIFEST and schema-mapping.csv
+PAR-003,ticket_key_present,True,True,1,PASS,,BASELINE_MANIFEST and schema-mapping.csv
+PAR-003,ticket_key_unique,True,True,1,PASS,,BASELINE_MANIFEST and schema-mapping.csv
+PAR-003,ticket_key_mapping_count,1,1,1,PASS,,BASELINE_MANIFEST and schema-mapping.csv
+PAR-003,shared_field_present:ticket_id,True,True,,PASS,,selected V1 and V2 row-export headers
+PAR-003,shared_field_present:region,True,True,,PASS,,selected V1 and V2 row-export headers
+PAR-003,shared_field_present:product_area,True,True,,PASS,,selected V1 and V2 row-export headers
+PAR-003,shared_field_present:priority,True,True,,PASS,,selected V1 and V2 row-export headers
+PAR-003,shared_field_present:downtime_minutes,True,True,,PASS,,selected V1 and V2 row-export headers
+PAR-003,shared_field_present:customers_affected,True,True,,PASS,,selected V1 and V2 row-export headers

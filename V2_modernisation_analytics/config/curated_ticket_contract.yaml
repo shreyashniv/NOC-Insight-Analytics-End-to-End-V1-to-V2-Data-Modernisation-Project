@@ -1,0 +1,50 @@
+{
+  "contract_id": "noc-ticket-curated-v2",
+  "version": "2.0.0",
+  "grain": "one row per ticket_id",
+  "synthetic_data_only": true,
+  "source_contract_id": "tickets-source-v2.0.0",
+  "source_contract_version": "2.0.0",
+  "source_required_fields": [
+    "ticket_id", "opened_at_utc", "resolved_at_utc", "region", "site",
+    "product_area", "priority", "status", "category", "root_cause",
+    "owning_team", "source_channel", "customer_tier", "downtime_minutes",
+    "customers_affected", "error_rate_pct", "response_minutes",
+    "resolution_minutes", "sla_target_minutes", "customer_sentiment",
+    "security_incident_flag", "data_loss_flag", "source_system"
+  ],
+  "output_fields": [
+    "ticket_id", "opened_at_utc", "resolved_at_utc", "opened_date",
+    "opened_month", "day_of_week", "region", "site", "product_area",
+    "priority", "status", "category", "root_cause", "owning_team",
+    "source_channel", "customer_tier", "downtime_minutes",
+    "customers_affected", "error_rate_pct", "response_minutes",
+    "resolution_minutes", "resolution_hours", "sla_target_minutes",
+    "sla_met_flag", "customer_sentiment", "security_incident_flag",
+    "data_loss_flag", "critical_flag", "risk_flag", "high_impact_flag",
+    "incident_severity", "impact_score", "source_system",
+    "transformation_version", "v2_run_id", "source_row_number"
+  ],
+  "derived_fields": [
+    "opened_date", "opened_month", "day_of_week", "resolution_hours",
+    "sla_met_flag", "critical_flag", "risk_flag", "high_impact_flag",
+    "incident_severity", "impact_score", "transformation_version",
+    "v2_run_id", "source_row_number"
+  ],
+  "allowed_values": {
+    "priority": ["P1", "P2", "P3", "P4"],
+    "status": ["Open", "In Progress", "Resolved", "Closed"],
+    "region": ["East", "North", "South", "West"],
+    "customer_sentiment": ["Negative", "Neutral", "Positive", "Unknown"]
+  },
+  "numeric_bounds": {
+    "downtime_minutes": [0, 10080],
+    "customers_affected": [0, 1000000],
+    "error_rate_pct": [0, 100],
+    "response_minutes": [0, 10080],
+    "resolution_minutes": [0, 43200],
+    "sla_target_minutes": [1, 43200],
+    "incident_severity": [0, 100],
+    "impact_score": [0, 100]
+  }
+}

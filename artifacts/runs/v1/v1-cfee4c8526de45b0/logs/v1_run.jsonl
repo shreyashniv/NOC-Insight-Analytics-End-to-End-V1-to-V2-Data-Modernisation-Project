@@ -1,0 +1,2 @@
+{"event": "baseline_started", "level": "INFO", "row_count": 32, "source_sha256": "2cec29afe3bc63f38d852aefd0f5ab2f3f4c4136837e5ca9c33f3308a5ddb257", "status": "RUNNING", "timestamp_utc": "2026-08-18T00:47:45Z", "v1_run_id": "v1-cfee4c8526de45b0"}
+{"event": "baseline_completed", "level": "INFO", "manifest": "manifest.json", "status": "PASS", "timestamp_utc": "2026-08-18T00:47:46Z", "v1_run_id": "v1-cfee4c8526de45b0"}

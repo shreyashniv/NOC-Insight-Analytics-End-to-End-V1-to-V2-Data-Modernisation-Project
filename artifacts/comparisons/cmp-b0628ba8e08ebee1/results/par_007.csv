@@ -1,0 +1,5 @@
+rule_id,classification,relationship,v1_rule,v2_rule,v1_value,v2_value,affected_record_count,decision_id,decision_status,explanation,owner,review_condition,status,approval_id
+PAR-007,incident_severity,INTENDED_CORRECTION,HISTORICAL_AUDIT_RULE_RECONSTRUCTION,2.0.0_CURATED_OUTPUT,489.6447,31.0673,32,ADR-004,ACCEPTED,Old formula remains audit history only,Rule owner,Rule or threshold change,PASS,
+PAR-007,critical_flag,INTENDED_CORRECTION,HISTORICAL_AUDIT_RULE_RECONSTRUCTION,2.0.0_CURATED_OUTPUT,8,8,0,ADR-004,ACCEPTED,P1 or security or data loss,Rule owner,Rule or threshold change,PASS,
+PAR-007,risk_flag,INTENDED_CORRECTION,HISTORICAL_AUDIT_RULE_RECONSTRUCTION,2.0.0_CURATED_OUTPUT,3,16,13,ADR-004,ACCEPTED,Includes security data loss high error or high customer impact,Rule owner,Rule or threshold change,PASS,
+PAR-007,high_impact_flag,INTENDED_CORRECTION,HISTORICAL_AUDIT_RULE_RECONSTRUCTION,2.0.0_CURATED_OUTPUT,8,3,5,ADR-004,ACCEPTED,Stable absolute rule replaces population mean,Rule owner,Rule or threshold change,PASS,

@@ -1,0 +1,6 @@
+check: comparison_sha256sums
+evidence_root: artifacts/comparisons
+evidence_directories: 1
+checksum_entries: 23
+status: PASS
+checksum_file: artifacts/comparisons/cmp-b0628ba8e08ebee1/SHA256SUMS

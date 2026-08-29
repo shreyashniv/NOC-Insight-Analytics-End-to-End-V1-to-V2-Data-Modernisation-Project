@@ -1,0 +1,33 @@
+ticket_id,region,product_area,priority,downtime_minutes,customers_affected
+NOC-000001,North,Core Network,P1,48.5,4200
+NOC-000002,North,Mobile,P2,22,1400
+NOC-000003,North,Broadband,P3,8.5,350
+NOC-000004,North,Cloud,P4,0,25
+NOC-000005,South,Mobile,P1,61,5100
+NOC-000006,South,Broadband,P2,19.5,980
+NOC-000007,South,Cloud,P3,7,210
+NOC-000008,South,Core Network,P4,1.5,40
+NOC-000009,East,Broadband,P1,52,4600
+NOC-000010,East,Cloud,P2,25,1250
+NOC-000011,East,Core Network,P3,9,460
+NOC-000012,East,Mobile,P4,2,75
+NOC-000013,West,Cloud,P1,70,6200
+NOC-000014,West,Core Network,P2,17,870
+NOC-000015,West,Mobile,P3,6.5,290
+NOC-000016,West,Broadband,P4,0.5,15
+NOC-000017,North,Mobile,P1,44,3900
+NOC-000018,North,Broadband,P2,21,1100
+NOC-000019,North,Cloud,P3,11,510
+NOC-000020,North,Core Network,P4,2.5,60
+NOC-000021,South,Broadband,P1,57.5,4800
+NOC-000022,South,Cloud,P2,23.5,1320
+NOC-000023,South,Core Network,P3,10,430
+NOC-000024,South,Mobile,P4,1,35
+NOC-000025,East,Cloud,P1,66,5700
+NOC-000026,East,Core Network,P2,18.5,920
+NOC-000027,East,Mobile,P3,5.5,260
+NOC-000028,East,Broadband,P4,0,10
+NOC-000029,West,Core Network,P1,49.5,4400
+NOC-000030,West,Mobile,P2,20,1050
+NOC-000031,West,Broadband,P3,7.5,330
+NOC-000032,West,Cloud,P4,1,20

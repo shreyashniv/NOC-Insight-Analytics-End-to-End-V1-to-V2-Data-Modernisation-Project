@@ -1,0 +1,11 @@
+relationship_id,from_table,from_column,to_table,to_column,cardinality,cross_filter,active,delivery_status,acceptance_test,notes
+REL-001,Dim Date,date_key,Fact Ticket,date_key,one_to_many,single,true,STATIC_BUILD_SPECIFICATION,No missing fact key and opened-date filtering reconciles,Opened-date role only
+REL-002,Dim Region,region_key,Fact Ticket,region_key,one_to_many,single,true,STATIC_BUILD_SPECIFICATION,Every fact region key resolves and grouped counts reconcile,Shared V1 dimension
+REL-003,Dim Site,site_key,Fact Ticket,site_key,one_to_many,single,true,STATIC_BUILD_SPECIFICATION,Every fact site key resolves and site counts reconcile,Ticket-site grouping only
+REL-004,Dim Product Area,product_area_key,Fact Ticket,product_area_key,one_to_many,single,true,STATIC_BUILD_SPECIFICATION,Every fact product key resolves and V1 product counts reconcile,Uses product_area
+REL-005,Dim Priority,priority_key,Fact Ticket,priority_key,one_to_many,single,true,STATIC_BUILD_SPECIFICATION,Every fact priority key resolves and P1-P4 sorting works,Shared V1 dimension
+REL-006,Dim Status,status_key,Fact Ticket,status_key,one_to_many,single,true,STATIC_BUILD_SPECIFICATION,Every fact status key resolves and total equals status sum,Current status only
+REL-007,Dim Category,category_key,Fact Ticket,category_key,one_to_many,single,true,STATIC_BUILD_SPECIFICATION,Every fact category key resolves,Synthetic grouping
+REL-008,Dim Owning Team,owning_team_key,Fact Ticket,owning_team_key,one_to_many,single,true,STATIC_BUILD_SPECIFICATION,Every fact owning-team key resolves,Synthetic assignment
+REL-009,Run Manifest,attribute,NOT_APPLICABLE,NOT_APPLICABLE,disconnected,none,false,STATIC_BUILD_SPECIFICATION,Evidence measures return the selected run identity,Deliberately disconnected
+REL-010,Dim Root Cause,root_cause_key,Fact Ticket,root_cause_key,one_to_many,single,true,STATIC_BUILD_SPECIFICATION,Every fact root-cause key resolves including Unconfirmed,Synthetic source-labelled cause grouping

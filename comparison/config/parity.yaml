@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.0.0",
+  "policy_id": "noc-v1-v2-parity-2.0.0",
+  "par_rules": [
+    {"rule_id": "PAR-001", "severity": "BLOCKER", "description": "Approved V1 commit, manifest, input and expected-result identity"},
+    {"rule_id": "PAR-002", "severity": "BLOCKER", "description": "Same immutable source cohort or tested cohort bridge"},
+    {"rule_id": "PAR-003", "severity": "BLOCKER", "description": "Unambiguous ticket grain, key and mapped relationship"},
+    {"rule_id": "PAR-004", "severity": "BLOCKER", "description": "Source, accepted and rejected population bridge"},
+    {"rule_id": "PAR-005", "severity": "BLOCKER", "description": "Six normalised shared fields agree by safe ticket ID"},
+    {"rule_id": "PAR-006", "severity": "BLOCKER", "description": "Retained KPI values agree within declared tolerance"},
+    {"rule_id": "PAR-007", "severity": "BLOCKER", "description": "Intended corrections have approved decision and both-value evidence"},
+    {"rule_id": "PAR-008", "severity": "HIGH", "description": "Changed classifications have transition matrix and safe affected IDs"},
+    {"rule_id": "PAR-009", "severity": "BLOCKER", "description": "Dashboard pages and measures reconcile to honest inventories"},
+    {"rule_id": "PAR-010", "severity": "BLOCKER", "description": "Every in-scope V1 component has exactly one complete treatment"}
+  ],
+  "baseline_reference_path": "V1_operational_baseline/BASELINE_MANIFEST.json",
+  "canonical_source_path": "shared/data/sample/canonical_ticket_snapshot.csv",
+  "decision_log_path": "docs/governance/decision-log.md",
+  "bi_catalogues": {
+    "pages": "V2_modernisation_analytics/bi/pages.csv",
+    "measures": "V2_modernisation_analytics/bi/measures.csv",
+    "visuals": "V2_modernisation_analytics/bi/visuals.csv"
+  },
+  "ticket_key": "ticket_id",
+  "source_identity_required": true,
+  "shared_fields": {
+    "ticket_id": {"kind": "string", "normalisation": "trim", "absolute_tolerance": "0"},
+    "region": {"kind": "string", "normalisation": "trim", "absolute_tolerance": "0"},
+    "product_area": {"kind": "string", "normalisation": "trim", "absolute_tolerance": "0"},
+    "priority": {"kind": "string", "normalisation": "trim", "absolute_tolerance": "0"},
+    "downtime_minutes": {"kind": "decimal", "normalisation": "decimal", "absolute_tolerance": "0.000001"},
+    "customers_affected": {"kind": "integer", "normalisation": "integer", "absolute_tolerance": "0"}
+  },
+  "kpi_rules": [
+    {"kpi_id": "TOTAL_TICKETS", "dimensions": [], "absolute_tolerance": "0"},
+    {"kpi_id": "TICKETS_BY_PRIORITY", "dimensions": ["priority"], "absolute_tolerance": "0"},
+    {"kpi_id": "TICKETS_BY_REGION", "dimensions": ["region"], "absolute_tolerance": "0"},
+    {"kpi_id": "TICKETS_BY_PRODUCT_AREA", "dimensions": ["product_area"], "absolute_tolerance": "0"},
+    {"kpi_id": "TICKETS_BY_REGION_PRIORITY", "dimensions": ["region", "priority"], "absolute_tolerance": "0"}
+  ],
+  "mapping_files": [
+    {"name": "component-mapping.csv", "minimum_rows": 1},
+    {"name": "schema-mapping.csv", "minimum_rows": 6},
+    {"name": "transformation-mapping.csv", "minimum_rows": 1},
+    {"name": "kpi-mapping.csv", "minimum_rows": 5},
+    {"name": "dashboard-mapping.csv", "minimum_rows": 1}
+  ],
+  "intended_corrections": [
+    {"component_id": "CMP-014", "classification": "incident_severity", "kind": "decimal", "decision_id": "ADR-004"},
+    {"component_id": "CMP-015", "classification": "critical_flag", "kind": "boolean", "decision_id": "ADR-004"},
+    {"component_id": "CMP-016", "classification": "risk_flag", "kind": "boolean", "decision_id": "ADR-004"},
+    {"component_id": "CMP-017", "classification": "high_impact_flag", "kind": "boolean", "decision_id": "ADR-004"}
+  ],
+  "v1_components": [
+    "CMP-001", "CMP-003", "CMP-004", "CMP-005", "CMP-006", "CMP-007", "CMP-008",
+    "CMP-009", "CMP-010", "CMP-018", "CMP-019", "CMP-020", "CMP-027", "CMP-028"
+  ],
+  "dashboard_page_aliases": {
+    "Executive/analytical page contexts": "Executive Overview"
+  },
+  "accepted_success_statuses": ["PASS", "SUCCESS", "COMPLETED"]
+}

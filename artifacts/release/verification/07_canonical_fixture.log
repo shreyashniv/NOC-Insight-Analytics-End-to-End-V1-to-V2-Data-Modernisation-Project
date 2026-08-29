@@ -1,0 +1,9 @@
+command: '<python>' -B shared/scripts/generate_canonical_fixture.py --verify
+working_directory: .
+exit_code: 0
+
+[stdout]
+PASS: 32 deterministic synthetic rows; sha256=2cec29afe3bc63f38d852aefd0f5ab2f3f4c4136837e5ca9c33f3308a5ddb257
+
+[stderr]
+

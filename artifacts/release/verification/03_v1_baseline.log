@@ -1,0 +1,17 @@
+command: '<python>' -B -m unittest discover -s V1_operational_baseline/tests -v
+working_directory: .
+exit_code: 0
+
+[stdout]
+
+
+[stderr]
+test_frozen_identity_and_full_run (test_expected_results.ExpectedResultTests.test_frozen_identity_and_full_run) ... ok
+test_projection_matches_reviewed_rows (test_expected_results.ExpectedResultTests.test_projection_matches_reviewed_rows) ... ok
+test_queries_match_reviewed_exports (test_queries.QueryRegressionTests.test_queries_match_reviewed_exports) ... ok
+test_schema_rejects_invalid_values (test_queries.QueryRegressionTests.test_schema_rejects_invalid_values) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.757s
+
+OK

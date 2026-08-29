@@ -1,0 +1,239 @@
+{
+  "artifact_type": "machine-generated-release-verification",
+  "checks": [
+    {
+      "check": "repository_validator",
+      "command": [
+        "<python>",
+        "-B",
+        "tools/validate_repository.py",
+        "--root",
+        "./.",
+        "--regenerating-release-evidence",
+        "--json",
+        "--report",
+        "./artifacts/validation/repository_integrity.json"
+      ],
+      "exit_code": 0,
+      "finding_count": 0,
+      "finished_at_utc": "2026-08-19T07:37:39.750698Z",
+      "log_path": "artifacts/release/verification/01_repository_validator.log",
+      "log_sha256": "79f8cb8093281b7797c0b183e0ea91713dd8f113a411139b80f2406c34ba6f9c",
+      "started_at_utc": "2026-08-19T07:37:22.404698Z",
+      "status": "PASS",
+      "validator_status": "PASS",
+      "working_directory": "."
+    },
+    {
+      "check": "shared_source_contract",
+      "command": [
+        "<python>",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "shared/tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "expected_test_count": 5,
+      "finished_at_utc": "2026-08-19T07:37:40.165693Z",
+      "log_path": "artifacts/release/verification/02_shared_source_contract.log",
+      "log_sha256": "b1d1130e3ce726a82ba0d4a4f660c2a0ca305882995d3b0d6243503903f7fcd9",
+      "observed_test_count": 5,
+      "started_at_utc": "2026-08-19T07:37:39.760691Z",
+      "status": "PASS",
+      "working_directory": "."
+    },
+    {
+      "check": "v1_baseline",
+      "command": [
+        "<python>",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "V1_operational_baseline/tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "expected_test_count": 4,
+      "finished_at_utc": "2026-08-19T07:37:41.214698Z",
+      "log_path": "artifacts/release/verification/03_v1_baseline.log",
+      "log_sha256": "77f21e66226fb75a4917c37c5cb6de2b32ea2bef7841aee87cdb3ec33e7917b4",
+      "observed_test_count": 4,
+      "started_at_utc": "2026-08-19T07:37:40.170692Z",
+      "status": "PASS",
+      "working_directory": "."
+    },
+    {
+      "check": "v2_modernisation",
+      "command": [
+        "<python>",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "V2_modernisation_analytics/tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "expected_test_count": 57,
+      "finished_at_utc": "2026-08-19T07:37:46.801819Z",
+      "log_path": "artifacts/release/verification/04_v2_modernisation.log",
+      "log_sha256": "c84d84c3a580c631d27349ad049ddd05c66ee4dba862ae09c5358bfd4ec5ae3a",
+      "observed_test_count": 57,
+      "started_at_utc": "2026-08-19T07:37:41.218698Z",
+      "status": "PASS",
+      "working_directory": "."
+    },
+    {
+      "check": "v1_v2_comparison",
+      "command": [
+        "<python>",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "comparison/tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "expected_test_count": 4,
+      "finished_at_utc": "2026-08-19T07:37:47.752820Z",
+      "log_path": "artifacts/release/verification/05_v1_v2_comparison.log",
+      "log_sha256": "84f420b2d52c8eecacd681a30762d97c7418996c8aa1e8264bce7d61e725c1d3",
+      "observed_test_count": 4,
+      "started_at_utc": "2026-08-19T07:37:46.806825Z",
+      "status": "PASS",
+      "working_directory": "."
+    },
+    {
+      "check": "python_compileall",
+      "command": [
+        "<python>",
+        "-B",
+        "-m",
+        "compileall",
+        "-q",
+        "-f",
+        "shared",
+        "V1_operational_baseline/scripts",
+        "V1_operational_baseline/tests",
+        "V2_modernisation_analytics/src",
+        "V2_modernisation_analytics/tests",
+        "comparison/scripts",
+        "comparison/tests",
+        "tools"
+      ],
+      "exit_code": 0,
+      "finished_at_utc": "2026-08-19T07:37:48.411818Z",
+      "input_mode": "exact-byte temporary source mirror",
+      "log_path": "artifacts/release/verification/06_python_compileall.log",
+      "log_sha256": "8926dfd5961e3d73c5f9be4c66d69e6892c364443f072183b940aa2906e4220a",
+      "started_at_utc": "2026-08-19T07:37:47.826824Z",
+      "status": "PASS",
+      "working_directory": "<temporary-source-mirror>"
+    },
+    {
+      "check": "canonical_fixture",
+      "command": [
+        "<python>",
+        "-B",
+        "shared/scripts/generate_canonical_fixture.py",
+        "--verify"
+      ],
+      "exit_code": 0,
+      "finished_at_utc": "2026-08-19T07:37:48.591821Z",
+      "log_path": "artifacts/release/verification/07_canonical_fixture.log",
+      "log_sha256": "633f27973b1d9b1a2efcfc519ae5a7020af01a5a4da6a0b805fe20ddf3efd2bc",
+      "started_at_utc": "2026-08-19T07:37:48.444825Z",
+      "status": "PASS",
+      "working_directory": "."
+    },
+    {
+      "check": "immutable_v1_verify_only",
+      "command": [
+        "<python>",
+        "-B",
+        "V1_operational_baseline/scripts/run_baseline.py",
+        "--verify-only"
+      ],
+      "exit_code": 0,
+      "finished_at_utc": "2026-08-19T07:37:49.173176Z",
+      "log_path": "artifacts/release/verification/08_immutable_v1_verify_only.log",
+      "log_sha256": "132fa7ce2184f83d129e9ca6b14b8ea4c741f38c6e4f3756e45782bc7d6665d1",
+      "started_at_utc": "2026-08-19T07:37:48.595824Z",
+      "status": "PASS",
+      "working_directory": "."
+    },
+    {
+      "check": "v1_sha256sums",
+      "checksum_entries": 6,
+      "errors": [],
+      "evidence_directory": "v1-cfee4c8526de45b0",
+      "evidence_root": "artifacts/runs/v1",
+      "exit_code": 0,
+      "finished_at_utc": "2026-08-19T07:37:49.203180Z",
+      "log_path": "artifacts/release/verification/09_v1_sha256sums.log",
+      "log_sha256": "7ef5b6ce9f656c5c9f498779ac52e3fb53b354c7f6e55906e5ce3006cdb0031c",
+      "started_at_utc": "2026-08-19T07:37:49.177176Z",
+      "status": "PASS"
+    },
+    {
+      "check": "v2_sha256sums",
+      "checksum_entries": 19,
+      "errors": [],
+      "evidence_directory": "v2-release-20260819-008",
+      "evidence_root": "artifacts/runs/v2",
+      "exit_code": 0,
+      "finished_at_utc": "2026-08-19T07:37:49.280181Z",
+      "log_path": "artifacts/release/verification/10_v2_sha256sums.log",
+      "log_sha256": "c550f072b09f0fdd0df8c42693e77b136223072a350bc0f333c95f379b5f71ed",
+      "started_at_utc": "2026-08-19T07:37:49.206181Z",
+      "status": "PASS"
+    },
+    {
+      "check": "comparison_sha256sums",
+      "checksum_entries": 23,
+      "errors": [],
+      "evidence_directory": "cmp-b0628ba8e08ebee1",
+      "evidence_root": "artifacts/comparisons",
+      "exit_code": 0,
+      "finished_at_utc": "2026-08-19T07:37:49.370176Z",
+      "log_path": "artifacts/release/verification/11_comparison_sha256sums.log",
+      "log_sha256": "5db8b6091b3068b3b217f18bdf6ec34393d497cc9a2374d32e53ed6742bfd888",
+      "started_at_utc": "2026-08-19T07:37:49.283177Z",
+      "status": "PASS"
+    }
+  ],
+  "checks_failed": 0,
+  "checks_passed": 11,
+  "finished_at_utc": "2026-08-19T07:37:49.373180Z",
+  "integrity": {
+    "finding_count": 0,
+    "report_path": "artifacts/validation/repository_integrity.json",
+    "report_sha256": "7ba466fc57191d28b4b1882ace223f3f8fa443159d6e02642893378022d0a31a",
+    "status": "PASS"
+  },
+  "overall_status": "PASS",
+  "python": {
+    "executable": "<python>",
+    "implementation": "cpython",
+    "version": "3.12.13"
+  },
+  "repository_root": ".",
+  "schema_version": "1.0.0",
+  "started_at_utc": "2026-08-19T07:37:22.404698Z",
+  "test_totals": {
+    "expected": 70,
+    "observed": 70,
+    "passed_suites": 4,
+    "suite_count": 4
+  },
+  "truth_statement": "Verification uses the repository's deterministic synthetic fixture and immutable local evidence; it does not claim production telemetry or a live service."
+}

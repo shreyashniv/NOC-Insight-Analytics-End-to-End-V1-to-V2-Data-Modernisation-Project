@@ -1,0 +1,12 @@
+{
+  "policy_id": "noc-insight-reference-alerts-v2",
+  "version": "2.0.0",
+  "delivery_status": "DEFERRED",
+  "delivery_reason": "This portable reference repository has no configured external paging service.",
+  "rules": [
+    {"alert_id": "ALT-001", "condition": "pipeline failed", "severity": "BLOCKER", "owner": "Data Platform", "runbook": "docs/operations-runbook.md"},
+    {"alert_id": "ALT-002", "condition": "data-quality blocker or high rule failed", "severity": "HIGH", "owner": "Data Quality", "runbook": "docs/operations-runbook.md"},
+    {"alert_id": "ALT-003", "condition": "comparison failed", "severity": "HIGH", "owner": "Migration Owner", "runbook": "../docs/v1-v2/comparison-runbook.md"}
+  ],
+  "acceptance_to_activate": "Configure a real destination, perform a safe test, record delivery evidence and name the accountable owner."
+}

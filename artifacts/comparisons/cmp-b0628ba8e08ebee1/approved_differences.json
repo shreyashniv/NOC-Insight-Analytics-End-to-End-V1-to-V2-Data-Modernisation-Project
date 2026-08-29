@@ -1,0 +1,7 @@
+{
+  "approvals": [],
+  "evaluated_for_comparison_id": "cmp-b0628ba8e08ebee1",
+  "policy": "An approval must match one scope, rule_id, and exact key; contain a rationale and role; and remain unexpired.",
+  "register_id": "noc-approved-differences-1.0.0",
+  "schema_version": "1.0.0"
+}

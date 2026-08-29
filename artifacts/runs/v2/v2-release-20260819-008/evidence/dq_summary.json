@@ -1,0 +1,12 @@
+{
+  "accepted_rows": 32,
+  "blocker_count": 0,
+  "overall_status": "PASS",
+  "rejected_rows": 0,
+  "row_reconciliation_difference": 0,
+  "rule_count": 17,
+  "source_rows": 32,
+  "status_counts": {
+    "PASS": 17
+  }
+}

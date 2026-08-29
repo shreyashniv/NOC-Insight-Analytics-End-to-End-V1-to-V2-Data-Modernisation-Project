@@ -1,0 +1,25 @@
+measure_id,measure_name,display_folder,format_string,definition_summary,kpi_id,source_columns,zero_denominator,tolerance,delivery_status,evidence_test
+MSR-001,Total Tickets,Population,#,Distinct ticket_id,KPI-001,ticket_id,Not applicable,0,STATIC_BUILD_SPECIFICATION,BI-KPI-001
+MSR-002,Resolved Tickets,Population,#,Tickets in Resolved or Closed,KPI-006,status,Not applicable,0,STATIC_BUILD_SPECIFICATION,BI-KPI-002
+MSR-003,Current Backlog,Population,#,Tickets in Open or In Progress,KPI-007,status,Not applicable,0,STATIC_BUILD_SPECIFICATION,BI-KPI-003
+MSR-004,Critical Incidents,Risk,#,Count critical flag true,KPI-008,critical_flag,Not applicable,0,STATIC_BUILD_SPECIFICATION,BI-KPI-005
+MSR-005,Critical Rate,Risk,0.0%,Critical count divided by total,KPI-009,critical_flag; ticket_id,BLANK,0.000001,STATIC_BUILD_SPECIFICATION,BI-KPI-005
+MSR-006,Risk Incidents,Risk,#,Count risk flag true,KPI-010,risk_flag,Not applicable,0,STATIC_BUILD_SPECIFICATION,BI-KPI-011
+MSR-007,Risk Rate,Risk,0.0%,Risk count divided by total,KPI-011,risk_flag; ticket_id,BLANK,0.000001,STATIC_BUILD_SPECIFICATION,BI-KPI-011
+MSR-008,High Impact Incidents,Impact,#,Count high-impact flag true,KPI-012,high_impact_flag,Not applicable,0,STATIC_BUILD_SPECIFICATION,BI-KPI-011
+MSR-009,High Impact Rate,Impact,0.0%,High-impact count divided by total,KPI-013,high_impact_flag; ticket_id,BLANK,0.000001,STATIC_BUILD_SPECIFICATION,BI-KPI-011
+MSR-010,Total Downtime Minutes,Impact,#,Sum downtime minutes,KPI-014,downtime_minutes,Not applicable,0.000001,STATIC_BUILD_SPECIFICATION,BI-GRP-008
+MSR-011,Average Downtime Minutes,Impact,0.00,Mean downtime minutes,KPI-015,downtime_minutes,BLANK,0.000001,STATIC_BUILD_SPECIFICATION,BI-GRP-008
+MSR-012,Customers Affected,Impact,#,Sum customers affected,KPI-016,customers_affected,Not applicable,0,STATIC_BUILD_SPECIFICATION,BI-GRP-008
+MSR-013,Customer Minutes Impacted,Impact,#,Sum row product of customers and downtime,KPI-017,customers_affected; downtime_minutes,Not applicable,0.000001,STATIC_BUILD_SPECIFICATION,BI-KPI-007
+MSR-014,Average Incident Severity,Impact,0.00,Mean incident severity,KPI-018,incident_severity,BLANK,0.000001,STATIC_BUILD_SPECIFICATION,BI-KPI-006
+MSR-015,Average Resolution Hours,Resolution and SLA,0.00,Mean nonblank resolution hours,KPI-019,resolution_hours,BLANK,0.000001,STATIC_BUILD_SPECIFICATION,BI-KPI-008
+MSR-016,P50 Resolution Hours,Resolution and SLA,0.00,Median resolution hours,KPI-020,resolution_hours,BLANK,0.0001,STATIC_BUILD_SPECIFICATION,BI-KPI-009
+MSR-017,P90 Resolution Hours,Resolution and SLA,0.00,90th percentile inclusive resolution hours,KPI-021,resolution_hours,BLANK,0.0001,STATIC_BUILD_SPECIFICATION,BI-KPI-009
+MSR-018,SLA Eligible Tickets,Resolution and SLA,#,Count nonblank sla_met_flag,KPI-022,sla_met_flag,Not applicable,0,STATIC_BUILD_SPECIFICATION,BI-KPI-010
+MSR-019,SLA Met Tickets,Resolution and SLA,#,Count eligible true sla_met_flag,KPI-023,sla_met_flag,Not applicable,0,STATIC_BUILD_SPECIFICATION,BI-KPI-010
+MSR-020,SLA Compliance Rate,Resolution and SLA,0.0%,SLA met divided by eligible,KPI-024,sla_met_flag,BLANK,0.000001,STATIC_BUILD_SPECIFICATION,BI-KPI-010
+MSR-021,Security Incidents,Risk,#,Count source security flag true,NOT_APPLICABLE,security_incident_flag,Not applicable,0,STATIC_BUILD_SPECIFICATION,BI-GRP-013
+MSR-022,Data Loss Incidents,Risk,#,Count source data-loss flag true,NOT_APPLICABLE,data_loss_flag,Not applicable,0,STATIC_BUILD_SPECIFICATION,BI-GRP-013
+MSR-023,Evidence Run ID,Evidence,Text,Selected run ID from manifest/curated lineage,NOT_APPLICABLE,v2_run_id,Not applicable,exact,STATIC_BUILD_SPECIFICATION,BI-EVD-001
+MSR-024,Evidence Source Hash,Evidence,Text,Source SHA-256 from run manifest,NOT_APPLICABLE,Run Manifest,Not applicable,exact,STATIC_BUILD_SPECIFICATION,BI-EVD-001

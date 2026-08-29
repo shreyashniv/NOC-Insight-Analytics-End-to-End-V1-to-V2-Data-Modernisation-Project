@@ -1,0 +1,96 @@
+{
+  "artifact_type": "machine-generated-current-evidence",
+  "file_count": 18,
+  "files": [
+    {
+      "path": "dashboard/dashboard_data.json",
+      "sha256": "d8e295e342889e1d67c333ec71e4f7bbb64d5acc47a340c75faaeb3399f2eff1",
+      "size_bytes": 12827
+    },
+    {
+      "path": "dashboard/dashboard_manifest.json",
+      "sha256": "a8ed59e5a45c3c3c2cba6ddd115c5bf17e9f2c015708fb99bad8438657a5f15b",
+      "size_bytes": 9514
+    },
+    {
+      "path": "dashboard/index.html",
+      "sha256": "6e7035fab71ae6cf930a402817bfa10dabc6c8645a929a00b315e26722081ab8",
+      "size_bytes": 124540
+    },
+    {
+      "path": "data/curated_tickets.csv",
+      "sha256": "f26ab425e2dade9b24d07ba1c08cb29844e4284f96f27673800694be470b6673",
+      "size_bytes": 9858
+    },
+    {
+      "path": "data/quarantine/rejected_records.csv",
+      "sha256": "c65ae3cccc487b1cf8dfa1aa64ae5e2443a68c22757be7a4ffb3eca91983bac4",
+      "size_bytes": 53
+    },
+    {
+      "path": "evidence/curated_metrics.csv",
+      "sha256": "217dc4fa08a40ea3e2e2a3083d42cac9c30e5a7e36b754b2ecd99848f832b2b4",
+      "size_bytes": 661
+    },
+    {
+      "path": "evidence/curated_metrics.json",
+      "sha256": "4a98deea4c163d2355088798759a3fca513af5ac08040f3313ea51c1789901a3",
+      "size_bytes": 1585
+    },
+    {
+      "path": "evidence/dq_results.json",
+      "sha256": "4248ae692ff56b0e0c6cfbf12e8400b5bdc79b0c55761567d40cf06b47d7037e",
+      "size_bytes": 5540
+    },
+    {
+      "path": "evidence/dq_summary.csv",
+      "sha256": "0f12e1a23da4574c1a932733faa466d9ef084232b255f963f3fbfeb635af3527",
+      "size_bytes": 2095
+    },
+    {
+      "path": "evidence/dq_summary.json",
+      "sha256": "2a2d4598c922c5ca181188c0d841246a7ccc11fc20e590e7f0a43ba83f5fe70b",
+      "size_bytes": 218
+    },
+    {
+      "path": "evidence/etl_events.jsonl",
+      "sha256": "95eb23f8200e3c7c53fb82dca9d29286627382fff4957124dc3f66d362816098",
+      "size_bytes": 2761
+    },
+    {
+      "path": "evidence/grouped_metrics.csv",
+      "sha256": "104295975f0ae5ea629f9b21c8fddbd044e091e63d6455a0460b968f91adaf4c",
+      "size_bytes": 882
+    },
+    {
+      "path": "evidence/row_reconciliation.json",
+      "sha256": "6a8dcb0f0eb9a2518fef15fd08906303effc2145fd8580692e5d4d2441ab39af",
+      "size_bytes": 215
+    },
+    {
+      "path": "evidence/source_manifest.json",
+      "sha256": "337ebd1f8c5f6ed19a1ffb7fd4106209c61032587a0da28fa30f10d485f4deb8",
+      "size_bytes": 1098
+    },
+    {
+      "path": "evidence/warehouse_validation.json",
+      "sha256": "6c4315f3c7e878a89b481ebf0c7a393097b1fd059b6ca360f2695a8fbf3108dc",
+      "size_bytes": 426
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "c7b384d31ca869d40a982b6c154cadf600514404788165d0bf216aa10e3f8cc9",
+      "size_bytes": 3357
+    },
+    {
+      "path": "run_manifest.json",
+      "sha256": "c7b384d31ca869d40a982b6c154cadf600514404788165d0bf216aa10e3f8cc9",
+      "size_bytes": 3357
+    },
+    {
+      "path": "warehouse/noc_insight_warehouse.sqlite",
+      "sha256": "313c5fc15877cde6c6985c38985c7f3ced4f312553c231d7d3b6a86849b1fedc",
+      "size_bytes": 176128
+    }
+  ]
+}

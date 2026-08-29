@@ -1,0 +1,97 @@
+// NOC Insight governed explicit measures — semantic specification 2.0.0
+// Model table names must match semantic-model.md. No implicit measures.
+
+Total Tickets :=
+DISTINCTCOUNT ( 'Fact Ticket'[ticket_id] )
+
+Resolved Tickets :=
+CALCULATE (
+    [Total Tickets],
+    KEEPFILTERS ( 'Dim Status'[status] IN { "Resolved", "Closed" } )
+)
+
+Current Backlog :=
+CALCULATE (
+    [Total Tickets],
+    KEEPFILTERS ( 'Dim Status'[status] IN { "Open", "In Progress" } )
+)
+
+Critical Incidents :=
+CALCULATE ( [Total Tickets], KEEPFILTERS ( 'Fact Ticket'[critical_flag] = TRUE () ) )
+
+Critical Rate :=
+DIVIDE ( [Critical Incidents], [Total Tickets] )
+
+Risk Incidents :=
+CALCULATE ( [Total Tickets], KEEPFILTERS ( 'Fact Ticket'[risk_flag] = TRUE () ) )
+
+Risk Rate :=
+DIVIDE ( [Risk Incidents], [Total Tickets] )
+
+High Impact Incidents :=
+CALCULATE ( [Total Tickets], KEEPFILTERS ( 'Fact Ticket'[high_impact_flag] = TRUE () ) )
+
+High Impact Rate :=
+DIVIDE ( [High Impact Incidents], [Total Tickets] )
+
+Security Incidents :=
+CALCULATE ( [Total Tickets], KEEPFILTERS ( 'Fact Ticket'[security_incident_flag] = TRUE () ) )
+
+Data Loss Incidents :=
+CALCULATE ( [Total Tickets], KEEPFILTERS ( 'Fact Ticket'[data_loss_flag] = TRUE () ) )
+
+Total Downtime Minutes :=
+SUM ( 'Fact Ticket'[downtime_minutes] )
+
+Average Downtime Minutes :=
+AVERAGE ( 'Fact Ticket'[downtime_minutes] )
+
+Customers Affected :=
+SUM ( 'Fact Ticket'[customers_affected] )
+
+Customer Minutes Impacted :=
+SUMX (
+    'Fact Ticket',
+    'Fact Ticket'[customers_affected] * 'Fact Ticket'[downtime_minutes]
+)
+
+Average Incident Severity :=
+AVERAGE ( 'Fact Ticket'[incident_severity] )
+
+Average Resolution Hours :=
+AVERAGEX (
+    FILTER ( 'Fact Ticket', NOT ISBLANK ( 'Fact Ticket'[resolution_hours] ) ),
+    'Fact Ticket'[resolution_hours]
+)
+
+P50 Resolution Hours :=
+PERCENTILEX.INC (
+    FILTER ( 'Fact Ticket', NOT ISBLANK ( 'Fact Ticket'[resolution_hours] ) ),
+    'Fact Ticket'[resolution_hours],
+    0.50
+)
+
+P90 Resolution Hours :=
+PERCENTILEX.INC (
+    FILTER ( 'Fact Ticket', NOT ISBLANK ( 'Fact Ticket'[resolution_hours] ) ),
+    'Fact Ticket'[resolution_hours],
+    0.90
+)
+
+SLA Eligible Tickets :=
+COUNTROWS ( FILTER ( 'Fact Ticket', NOT ISBLANK ( 'Fact Ticket'[sla_met_flag] ) ) )
+
+SLA Met Tickets :=
+COUNTROWS ( FILTER ( 'Fact Ticket', 'Fact Ticket'[sla_met_flag] = TRUE () ) )
+
+SLA Compliance Rate :=
+DIVIDE ( [SLA Met Tickets], [SLA Eligible Tickets] )
+
+Evidence Run ID :=
+SELECTEDVALUE ( 'Fact Ticket'[v2_run_id], "Multiple or not supplied" )
+
+Evidence Source Hash :=
+CALCULATE (
+    SELECTEDVALUE ( 'Run Manifest'[value], "Not supplied" ),
+    'Run Manifest'[attribute] = "source_sha256"
+)

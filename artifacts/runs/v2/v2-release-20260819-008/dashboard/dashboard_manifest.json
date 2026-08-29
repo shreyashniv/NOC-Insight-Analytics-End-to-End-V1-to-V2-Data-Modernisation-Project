@@ -1,0 +1,321 @@
+{
+  "artifacts": {
+    "data": {
+      "path": "dashboard_data.json",
+      "sha256": "d8e295e342889e1d67c333ec71e4f7bbb64d5acc47a340c75faaeb3399f2eff1"
+    },
+    "html": {
+      "path": "index.html",
+      "sha256": "6e7035fab71ae6cf930a402817bfa10dabc6c8645a929a00b315e26722081ab8"
+    }
+  },
+  "comparison": {
+    "comparison_run_id": "not-supplied",
+    "overall_status": "not-supplied",
+    "supplied_input_sha256": "not-supplied"
+  },
+  "curated_input_sha256": "f26ab425e2dade9b24d07ba1c08cb29844e4284f96f27673800694be470b6673",
+  "curated_row_count": 32,
+  "dashboard_version": "3.1.0",
+  "generated_at_utc": "2026-08-19T05:57:34.487221Z",
+  "operating_mode": "local_static_file_reference",
+  "page_count": 8,
+  "pages": [
+    {
+      "decision_focus": "Where is operational pressure concentrated?",
+      "page_id": "executive-overview",
+      "summary": "Portfolio health, service exposure, and the governed signals that deserve executive attention.",
+      "title": "Executive Overview",
+      "visuals": [
+        {
+          "source_fields": [
+            "ticket_id",
+            "status",
+            "sla_met_flag",
+            "critical_flag",
+            "risk_flag",
+            "high_impact_flag",
+            "error_rate_pct",
+            "customers_affected",
+            "downtime_minutes",
+            "priority",
+            "incident_severity"
+          ],
+          "title": "Executive KPIs and observed impact context",
+          "type": "kpi_and_impact_scatter",
+          "visual_id": "executive-impact"
+        },
+        {
+          "source_fields": [
+            "status"
+          ],
+          "title": "Ticket portfolio by status",
+          "type": "donut_composition",
+          "visual_id": "executive-status"
+        },
+        {
+          "source_fields": [
+            "priority",
+            "status"
+          ],
+          "title": "Priority by lifecycle status",
+          "type": "priority_status_heat_matrix",
+          "visual_id": "executive-priority"
+        }
+      ]
+    },
+    {
+      "decision_focus": "Is demand converting into resolved work?",
+      "page_id": "volume-backlog",
+      "summary": "Observed ticket demand, current lifecycle mix, and the backlog carried by this static extract.",
+      "title": "Volume & Backlog",
+      "visuals": [
+        {
+          "source_fields": [
+            "ticket_id",
+            "status",
+            "opened_month",
+            "day_of_week"
+          ],
+          "title": "Volume and backlog KPI cards",
+          "type": "kpi_cards",
+          "visual_id": "volume-kpis"
+        },
+        {
+          "source_fields": [
+            "status"
+          ],
+          "title": "Volume by lifecycle status",
+          "type": "donut_composition",
+          "visual_id": "volume-status"
+        },
+        {
+          "source_fields": [
+            "day_of_week"
+          ],
+          "title": "Observed weekday opening cadence",
+          "type": "cohort_weekday_heat_matrix",
+          "visual_id": "volume-month"
+        }
+      ]
+    },
+    {
+      "decision_focus": "How much of the portfolio needs faster attention?",
+      "page_id": "priority-severity",
+      "summary": "Priority mix and the governed 0-100 incident-severity bands used by the V2 model.",
+      "title": "Priority & Severity",
+      "visuals": [
+        {
+          "source_fields": [
+            "priority",
+            "incident_severity"
+          ],
+          "title": "Priority and severity KPI cards",
+          "type": "kpi_cards",
+          "visual_id": "priority-kpis"
+        },
+        {
+          "source_fields": [
+            "priority"
+          ],
+          "title": "Tickets by priority",
+          "type": "donut_composition",
+          "visual_id": "priority-chart"
+        },
+        {
+          "source_fields": [
+            "incident_severity"
+          ],
+          "title": "Tickets by governed severity band",
+          "type": "heat_matrix",
+          "visual_id": "severity-chart"
+        }
+      ]
+    },
+    {
+      "decision_focus": "Where is workload distributed?",
+      "page_id": "region-site",
+      "summary": "Complete regional and site coverage without suppressing any of the 16 governed site groups.",
+      "title": "Region & Site",
+      "visuals": [
+        {
+          "source_fields": [
+            "region",
+            "site"
+          ],
+          "title": "Regional coverage KPI cards",
+          "type": "kpi_cards",
+          "visual_id": "region-site-kpis"
+        },
+        {
+          "source_fields": [
+            "region"
+          ],
+          "title": "Tickets by region",
+          "type": "donut_composition",
+          "visual_id": "region-chart"
+        },
+        {
+          "source_fields": [
+            "site"
+          ],
+          "title": "Tickets by site",
+          "type": "heat_matrix_all_groups",
+          "visual_id": "site-chart"
+        }
+      ]
+    },
+    {
+      "decision_focus": "Which services and causes dominate the workload?",
+      "page_id": "product-root-cause",
+      "summary": "Product exposure, classified causes, and downtime carried by the curated ticket population.",
+      "title": "Product & Root Cause",
+      "visuals": [
+        {
+          "source_fields": [
+            "product_area",
+            "root_cause"
+          ],
+          "title": "Product and cause KPI cards",
+          "type": "kpi_cards",
+          "visual_id": "product-kpis"
+        },
+        {
+          "source_fields": [
+            "product_area"
+          ],
+          "title": "Tickets by product area",
+          "type": "pareto_composition",
+          "visual_id": "product-chart"
+        },
+        {
+          "source_fields": [
+            "root_cause"
+          ],
+          "title": "Tickets by root cause",
+          "type": "lollipop_distribution",
+          "visual_id": "cause-chart"
+        }
+      ]
+    },
+    {
+      "decision_focus": "How reliably is work completed within target?",
+      "page_id": "sla-lifecycle",
+      "summary": "SLA eligibility, attainment, and resolution-duration distribution for terminal tickets.",
+      "title": "SLA & Lifecycle",
+      "visuals": [
+        {
+          "source_fields": [
+            "sla_met_flag",
+            "resolution_hours",
+            "status"
+          ],
+          "title": "SLA and lifecycle KPI cards",
+          "type": "kpi_cards",
+          "visual_id": "sla-kpis"
+        },
+        {
+          "source_fields": [
+            "ticket_id",
+            "sla_met_flag"
+          ],
+          "title": "SLA eligibility and attainment",
+          "type": "double_radial_composition",
+          "visual_id": "sla-attainment"
+        },
+        {
+          "source_fields": [
+            "ticket_id",
+            "resolution_minutes",
+            "sla_target_minutes",
+            "sla_met_flag"
+          ],
+          "title": "Per-ticket SLA target ratio",
+          "type": "ticket_ratio_strip",
+          "visual_id": "sla-ratio"
+        }
+      ]
+    },
+    {
+      "decision_focus": "Which governed signals indicate material exposure?",
+      "page_id": "risk-critical",
+      "summary": "Transparent escalation flags derived from the documented V2 critical, risk, and impact rules.",
+      "title": "Risk & Critical",
+      "visuals": [
+        {
+          "source_fields": [
+            "critical_flag",
+            "risk_flag",
+            "high_impact_flag"
+          ],
+          "title": "Risk and critical KPI cards",
+          "type": "kpi_cards",
+          "visual_id": "risk-kpis"
+        },
+        {
+          "source_fields": [
+            "ticket_id",
+            "error_rate_pct",
+            "customers_affected",
+            "downtime_minutes",
+            "risk_flag",
+            "incident_severity"
+          ],
+          "title": "Governed risk threshold context",
+          "type": "risk_threshold_bubble_scatter",
+          "visual_id": "risk-chart"
+        },
+        {
+          "source_fields": [
+            "critical_flag",
+            "risk_flag",
+            "high_impact_flag"
+          ],
+          "title": "Risk interpretation",
+          "type": "evidence_table",
+          "visual_id": "risk-evidence"
+        }
+      ]
+    },
+    {
+      "decision_focus": "Can this analytical result be trusted and reproduced?",
+      "page_id": "data-quality-v1-to-v2-comparison",
+      "summary": "Bound evidence for data quality, V1-to-V2 parity, source identity, and explicit limitations.",
+      "title": "Data Quality & V1-to-V2 Comparison",
+      "visuals": [
+        {
+          "source_fields": [
+            "run_manifest"
+          ],
+          "title": "Data-quality run evidence",
+          "type": "radial_evidence_panel",
+          "visual_id": "dq-evidence"
+        },
+        {
+          "source_fields": [
+            "comparison_summary"
+          ],
+          "title": "V1-to-V2 comparison evidence",
+          "type": "segmented_evidence_bar",
+          "visual_id": "comparison-evidence"
+        },
+        {
+          "source_fields": [
+            "source_sha256",
+            "source_row_count"
+          ],
+          "title": "Source traceability",
+          "type": "evidence_table",
+          "visual_id": "source-evidence"
+        }
+      ]
+    }
+  ],
+  "power_bi_artifact_claim": false,
+  "production_realtime_claim": false,
+  "run_id": "v2-release-20260819-008",
+  "schema_version": "1.0.0",
+  "source_sha256": "2cec29afe3bc63f38d852aefd0f5ab2f3f4c4136837e5ca9c33f3308a5ddb257",
+  "synthetic_data": true,
+  "visual_count": 24
+}

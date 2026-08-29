@@ -1,0 +1,4 @@
+parameter_name,type,required,example,secret,scope,validation,notes
+pRunRoot,Text,true,C:\path\to\repo\artifacts\runs\v2\<v2_run_id>,false,Desktop and gateway path,Directory exists and contains manifest.json plus data/curated_tickets.csv,Set locally; never commit a personal resolved value
+pExpectedContractVersion,Text,true,2.0.0,false,Query contract,Must equal transformation_version on every curated row,Blocks stale/incompatible output
+pExpectedSyntheticOnly,Logical,true,true,false,Evidence safety,Manifest synthetic_data_only must be true,This portfolio build refuses ambiguous production input

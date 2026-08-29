@@ -1,0 +1,19 @@
+NOC Insight Analytics — V1 to V2 Data Modernisation
+
+Project owner: Devyang (GitHub: Devyang111)
+Professional reconstruction date: 2026-08-18
+
+This educational portfolio package was reconstructed from a reviewed source
+project and an approved mentor blueprint. Newly created code, documents,
+diagrams, examples, fixtures, and build specifications are not historical
+production evidence.
+
+Synthetic or redistributable data is governed by DATA_PROVENANCE.md. The
+Power BI folder is a build specification and contains no fabricated PBIX.
+Example logs are non-runtime only. Ordered transition or reopen history,
+retained daily snapshots and time-series, SLA pause calendars, device or
+network telemetry, and production services remain blocked or deferred.
+Current synthetic ticket lifecycle/status, site, and ticket-level SLA are
+governed V2 extensions.
+
+See AUTHORS.md, AUTHENTICITY.md, DATA_PROVENANCE.md, and LICENSE.

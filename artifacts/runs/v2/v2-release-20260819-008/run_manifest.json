@@ -1,0 +1,115 @@
+{
+  "artifact_type": "machine-generated-current-evidence",
+  "configuration": {
+    "contract_sha256": "6900191c8d16e3afb7a5a995e0ffc02a4cce7485ec89b617a30587c57ae48158",
+    "effective_hash": "8dd4c3bb50af6df947c06110f8059294d15282f187bfda4ef850238d1b22e3b1",
+    "executed_rule_ids": [
+      "CON-001",
+      "CON-002",
+      "DER-001",
+      "DOM-001",
+      "DOM-002",
+      "ING-001",
+      "ING-002",
+      "KEY-001",
+      "KEY-002",
+      "LIN-001",
+      "NUM-001",
+      "PRIV-001",
+      "REC-001",
+      "REF-001",
+      "TIME-001",
+      "TIME-003",
+      "TRN-001"
+    ],
+    "rules_sha256": "4815b1848b515ac0bfc24787fbcff034487dc82ba43f6ed6580fc566a53d2579",
+    "settings_sha256": "5f2e0ac658b45bd6a1286a45ea1001655151a9ce5860a35904b5115955288747"
+  },
+  "data_quality": {
+    "accepted_rows": 32,
+    "blocker_count": 0,
+    "overall_status": "PASS",
+    "rejected_rows": 0,
+    "row_reconciliation_difference": 0,
+    "rule_count": 17,
+    "source_rows": 32,
+    "status_counts": {
+      "PASS": 17
+    }
+  },
+  "duration_seconds": 1.035806,
+  "finished_at_utc": "2026-08-19T05:57:34Z",
+  "input": {
+    "contract_id": "tickets-source-v2.0.0",
+    "contract_version": "2.0.0",
+    "row_count": 32,
+    "sha256": "2cec29afe3bc63f38d852aefd0f5ab2f3f4c4136837e5ca9c33f3308a5ddb257"
+  },
+  "outputs": {
+    "curated_contract_id": "noc-ticket-curated-v2",
+    "curated_contract_version": "2.0.0",
+    "curated_csv": "data/curated_tickets.csv",
+    "curated_field_count": 36,
+    "curated_sha256": "f26ab425e2dade9b24d07ba1c08cb29844e4284f96f27673800694be470b6673",
+    "dashboard_status": "PASS",
+    "warehouse_status": "PASS"
+  },
+  "overall_status": "PASS",
+  "project": {
+    "environment": "local-reference",
+    "name": "NOC Insight Analytics",
+    "version": "2.0.0"
+  },
+  "rows": {
+    "accepted": 32,
+    "rejected": 0,
+    "source": 32
+  },
+  "run_id": "v2-release-20260819-008",
+  "schema_version": "2.0.0",
+  "source": {
+    "artifact_type": "machine-generated-current-evidence",
+    "column_count": 23,
+    "columns": [
+      "ticket_id",
+      "opened_at_utc",
+      "resolved_at_utc",
+      "region",
+      "site",
+      "product_area",
+      "priority",
+      "status",
+      "category",
+      "root_cause",
+      "owning_team",
+      "source_channel",
+      "customer_tier",
+      "downtime_minutes",
+      "customers_affected",
+      "error_rate_pct",
+      "response_minutes",
+      "resolution_minutes",
+      "sla_target_minutes",
+      "customer_sentiment",
+      "security_incident_flag",
+      "data_loss_flag",
+      "source_system"
+    ],
+    "contract_id": "tickets-source-v2.0.0",
+    "contract_version": "2.0.0",
+    "extracted_at_utc": "2026-08-19T05:57:33Z",
+    "row_count": 32,
+    "ruleset_id": "noc-insight-v2-data-quality",
+    "ruleset_version": "2.0.0",
+    "sha256": "2cec29afe3bc63f38d852aefd0f5ab2f3f4c4136837e5ca9c33f3308a5ddb257",
+    "size_bytes": 6607,
+    "source_name": "canonical_ticket_snapshot.csv",
+    "source_path_policy": "path intentionally omitted from portable evidence",
+    "synthetic_data_only": true,
+    "v2_run_id": "v2-release-20260819-008"
+  },
+  "started_at_utc": "2026-08-19T05:57:33Z",
+  "synthetic_data_only": true,
+  "truth_statement": "This run uses the bundled deterministic synthetic fixture and is not production telemetry.",
+  "v2_run_id": "v2-release-20260819-008"
+}

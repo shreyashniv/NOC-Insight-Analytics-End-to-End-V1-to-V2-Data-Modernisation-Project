@@ -1,0 +1,29 @@
+[project]
+name = "NOC Insight Analytics"
+version = "2.0.0"
+environment = "local-reference"
+synthetic_data_only = true
+
+[pipeline]
+fail_on_rejected_rows = true
+publish_curated = true
+build_warehouse = true
+build_dashboard = true
+encoding = "utf-8"
+
+[quality]
+rules_file = "config/data_quality.yaml"
+contract_file = "config/curated_ticket_contract.yaml"
+
+[warehouse]
+database_name = "noc_insight_warehouse.sqlite"
+enable_foreign_keys = true
+
+[dashboard]
+title = "NOC Insight Analytics"
+auto_refresh_seconds = 60
+
+[logging]
+level = "INFO"
+format = "jsonl"
+

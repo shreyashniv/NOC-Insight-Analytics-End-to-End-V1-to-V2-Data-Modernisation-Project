@@ -1,0 +1,43 @@
+{
+  "artifact_type": "machine-generated-screenshot-provenance",
+  "capture": {
+    "capture_batch_utc": "2026-08-19T07:31:26.840871Z",
+    "mode": "visible rendered local static dashboard",
+    "screenshot_count": 3,
+    "timestamp_source": "PNG filesystem modification time recorded at capture",
+    "tool": "Codex in-app Chromium browser screenshot"
+  },
+  "evidence_binding": {
+    "comparison_id": "cmp-b0628ba8e08ebee1",
+    "dashboard_data_sha256": "389b1c63eb1a99b18963668e27409190aafecdcf57e7d0c2e81842f059389e6e",
+    "dashboard_generated_at_utc": "2026-08-19T07:27:29.871494Z",
+    "dashboard_html_sha256": "d261aefc3a01063b3d4078e94128fbc2450e47bcb37d78cdfd4c1fbb9aac24f9",
+    "dashboard_manifest_path": "artifacts/release/dashboard/dashboard_manifest.json",
+    "dashboard_manifest_sha256": "30c80b07f8b52404a28ee1824d956dcdd6e45dfd1a3190d3c13090a0feb8a912",
+    "v2_run_id": "v2-release-20260819-008"
+  },
+  "generated_at_utc": "2026-08-19T07:37:56.306183Z",
+  "schema_version": "1.0.0",
+  "screenshots": [
+    {
+      "bytes": 552247,
+      "captured_at_utc": "2026-08-19T07:31:24.789867Z",
+      "path": "artifacts/release/dashboard/screenshots/01_executive_overview.png",
+      "sha256": "c36fd3f45b65ab2aeb0478389885a0ef9b7d31b0c279c2bc802e432e2c977318"
+    },
+    {
+      "bytes": 567542,
+      "captured_at_utc": "2026-08-19T07:31:26.599869Z",
+      "path": "artifacts/release/dashboard/screenshots/08_data_quality_and_comparison.png",
+      "sha256": "240b722cd71e9175ff6720fb0109cd18061ec1b21073dbd9a1798d2e5d4f3e19"
+    },
+    {
+      "bytes": 468895,
+      "captured_at_utc": "2026-08-19T07:31:26.840871Z",
+      "path": "artifacts/release/dashboard/screenshots/08_data_quality_and_comparison_evidence.png",
+      "sha256": "552ac8f03283ef6bdb3336f158eedd9fda9d3e878351814cce4572e9ce805c59"
+    }
+  ],
+  "status": "PASS",
+  "truth_statement": "Screenshots show the local static reference dashboard generated from the bundled deterministic synthetic fixture; they are not evidence of a production real-time service."
+}

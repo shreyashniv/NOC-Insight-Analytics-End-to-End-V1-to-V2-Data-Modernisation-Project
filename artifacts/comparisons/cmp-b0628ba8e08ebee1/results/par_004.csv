@@ -1,0 +1,5 @@
+rule_id,check,source_rows,v1_accepted,v2_accepted,v2_rejected,observed_difference,status,approval_id,evidence
+PAR-004,v1_population_equation,32,32,32,0,0,PASS,,run row counts and quarantine export
+PAR-004,v2_population_equation,32,32,32,0,0,PASS,,run row counts and quarantine export
+PAR-004,v2_exported_accepted,32,32,32,0,0,PASS,,run row counts and quarantine export
+PAR-004,quarantine_quantification,32,32,32,0,0,PASS,,run row counts and quarantine export

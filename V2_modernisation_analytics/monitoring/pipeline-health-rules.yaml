@@ -1,0 +1,12 @@
+{
+  "policy_id": "noc-insight-pipeline-health-v2",
+  "version": "2.0.0",
+  "signals": [
+    {"signal_id": "PIPELINE_STATUS", "threshold": "overall_status != PASS", "owner": "Data Platform", "action": "Stop publication and follow the operations runbook."},
+    {"signal_id": "REJECTED_ROWS", "threshold": "rejected_rows > 0", "owner": "Data Quality", "action": "Review quarantine and source contract."},
+    {"signal_id": "DQ_BLOCKERS", "threshold": "blocker_count > 0", "owner": "Data Quality", "action": "Block the release."},
+    {"signal_id": "WAREHOUSE_RECONCILIATION", "threshold": "foreign_key_violation_count > 0 or fact_rows != accepted_rows", "owner": "Analytics Engineering", "action": "Roll back warehouse publication."},
+    {"signal_id": "PARITY_STATUS", "threshold": "comparison_status != PASS", "owner": "Migration Owner", "action": "Investigate unapproved V1-to-V2 differences."},
+    {"signal_id": "EVIDENCE_AGE", "threshold": "latest_success_age_hours > 24", "owner": "Data Platform", "action": "Confirm schedule and source availability before freshness claims."}
+  ]
+}

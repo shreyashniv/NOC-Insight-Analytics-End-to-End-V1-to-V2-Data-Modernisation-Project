@@ -1,0 +1,6 @@
+check: v2_sha256sums
+evidence_root: artifacts/runs/v2
+evidence_directories: 1
+checksum_entries: 19
+status: PASS
+checksum_file: artifacts/runs/v2/v2-release-20260819-008/SHA256SUMS

@@ -1,6 +1,0 @@
-measure_name,logic,tool
-Total Tickets,COUNT(ticket_id),Power BI
-Critical Rate,SUM(critical_flag)/COUNT(ticket_id),Power BI
-Risk Rate,SUM(risk_flag)/COUNT(ticket_id),Power BI
-Avg Downtime,AVG(downtime_min),SQL/Power BI
-Severity Score,AVG(incident_severity),SQL

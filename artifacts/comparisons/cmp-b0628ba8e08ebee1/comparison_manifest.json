@@ -1,0 +1,147 @@
+{
+  "artifact_type": "machine-generated-current-evidence",
+  "comparison_id": "cmp-b0628ba8e08ebee1",
+  "conditional_extensions_in_retained_parity": false,
+  "created_at_utc": "2026-08-19T05:58:00Z",
+  "expired_approval_count": 0,
+  "input_identity": {
+    "canonical_source_sha256": "2cec29afe3bc63f38d852aefd0f5ab2f3f4c4136837e5ca9c33f3308a5ddb257",
+    "v1_manifest_sha256": "57ccdbb2ff1f3b2e4bf0f2b00672f14175c69bb9f6dc8239cbd0be7c1d367be7",
+    "v1_rows_sha256": "328697e886a8b295082559bd7a73bfda558600a6228498addea4401be6ada372",
+    "v2_manifest_sha256": "c7b384d31ca869d40a982b6c154cadf600514404788165d0bf216aa10e3f8cc9",
+    "v2_rows_sha256": "f26ab425e2dade9b24d07ba1c08cb29844e4284f96f27673800694be470b6673"
+  },
+  "outputs": {
+    "approved_differences.json": "84a4b4cd0b066fbbf72fcaa0213630e5dc4062b3a500f7c6fb772438e1204440",
+    "comparison_summary.md": "30e42c64cb91c85b208897a2c27a9d5c0975c7cd98aa3f6fdb102ae31a087635",
+    "logs/comparison.jsonl": "9966a31e93fe2d2d5ac7745f32cdbf5c99075aa2e2ed31968096c72774bd0140",
+    "results/kpi_parity.csv": "5c7fd78d4501403214d7127c1799aa02d1988215faf669ae38642f5a57d72f1e",
+    "results/mapping_coverage.csv": "8b717af6a9b501479e1839e490e19f291e2bfda37a107c59ac018e07e017d9be",
+    "results/mapping_file_health.csv": "8b717af6a9b501479e1839e490e19f291e2bfda37a107c59ac018e07e017d9be",
+    "results/par_001.csv": "fdbc8b0521be763bb2acd3ea9af93d672c319752bbcb4d023c4492268799dcc0",
+    "results/par_002.csv": "02506297b0586fcdcaefc1fd2d34d1ee5a556a1e6d64fbc76e4ff6a16751e271",
+    "results/par_003.csv": "484d771cf0ea9dfb450d6f7d0a49edfa276a001dfe6c61330f77f8d45007d4da",
+    "results/par_004.csv": "263e6d76214ca001e3a3351ebd06578d20efdc34dcd0aabdc1b502b54067dfb0",
+    "results/par_005.csv": "7a49aaaaef8029fe7ffd4260e1e39d9b8cf2f213f497b286ddbf51df590cac5e",
+    "results/par_006.csv": "5c7fd78d4501403214d7127c1799aa02d1988215faf669ae38642f5a57d72f1e",
+    "results/par_007.csv": "4d7ecc31a0363a42f90426dcd7c7f015f6bed15ab4d35b7ed24fdc5a81d2ce09",
+    "results/par_008.csv": "22e89a76e00e5a7dab6106c7c024c7c54bd78785cd00e18b052ff8741f848bef",
+    "results/par_008_affected_ids.csv": "56c611eafe4fda4a0c8c1afaea11502fa2791aa2443a7af873ebcddec6e9716d",
+    "results/par_009.csv": "a09e7a1c88b7adcef536af71b4fd89ee17d208b0c5f21a7f1667b2b2a7da2d3d",
+    "results/par_010.csv": "1bb4d9476c2975cae4cebbd5db2db5803f2d463519a549a826613c1c4231bee8",
+    "results/parity_rule_summary.csv": "adef2ecb6e5bfb95b28c347e089aa29b26d06b4ae168707a44fe686dbec52d7f",
+    "results/parity_rule_summary.json": "75ccb3e68cf1b4cb70f4ec4e76bfadcd4b90ce39d006cfa0cc909c183c079328",
+    "results/row_reconciliation.csv": "7a49aaaaef8029fe7ffd4260e1e39d9b8cf2f213f497b286ddbf51df590cac5e",
+    "results/schema_reconciliation.csv": "484d771cf0ea9dfb450d6f7d0a49edfa276a001dfe6c61330f77f8d45007d4da",
+    "results/source_identity.csv": "fdbc8b0521be763bb2acd3ea9af93d672c319752bbcb4d023c4492268799dcc0"
+  },
+  "parity_rules": {
+    "PAR-001": {
+      "evidence_file": "results/par_001.csv",
+      "fail_count": 0,
+      "result_count": 6,
+      "status": "PASS"
+    },
+    "PAR-002": {
+      "evidence_file": "results/par_002.csv",
+      "fail_count": 0,
+      "result_count": 3,
+      "status": "PASS"
+    },
+    "PAR-003": {
+      "evidence_file": "results/par_003.csv",
+      "fail_count": 0,
+      "result_count": 10,
+      "status": "PASS"
+    },
+    "PAR-004": {
+      "evidence_file": "results/par_004.csv",
+      "fail_count": 0,
+      "result_count": 4,
+      "status": "PASS"
+    },
+    "PAR-005": {
+      "evidence_file": "results/par_005.csv",
+      "fail_count": 0,
+      "result_count": 192,
+      "status": "PASS"
+    },
+    "PAR-006": {
+      "evidence_file": "results/par_006.csv",
+      "fail_count": 0,
+      "result_count": 29,
+      "status": "PASS"
+    },
+    "PAR-007": {
+      "evidence_file": "results/par_007.csv",
+      "fail_count": 0,
+      "result_count": 4,
+      "status": "PASS"
+    },
+    "PAR-008": {
+      "evidence_file": "results/par_008.csv",
+      "fail_count": 0,
+      "result_count": 13,
+      "status": "PASS"
+    },
+    "PAR-009": {
+      "evidence_file": "results/par_009.csv",
+      "fail_count": 0,
+      "result_count": 17,
+      "status": "PASS"
+    },
+    "PAR-010": {
+      "evidence_file": "results/par_010.csv",
+      "fail_count": 0,
+      "result_count": 14,
+      "status": "PASS"
+    }
+  },
+  "policy": {
+    "approved_differences_sha256": "fda9518f81c20280f4ee230a55bd796d82ee064ad12153d8320c21d13ecb1a8b",
+    "engine_sha256": "8c3242ff49f6b3a26d79d1cfbd0fd354475bf39d12de318a81195e095ced85c4",
+    "parity_rules_sha256": "0bae8ade63d934a956c0382f76a18fc575b430fa7755da1a47ccb330421a51e1",
+    "parity_sha256": "bd06abf46aa78d460d0f4b44b0965eb9b7f13cca5eff26f367836a9a26731a32",
+    "policy_id": "noc-v1-v2-parity-2.0.0"
+  },
+  "result_counts": {
+    "NOT_APPLICABLE": 4,
+    "PASS": 288
+  },
+  "schema_version": "2.0.0",
+  "status": "PASS",
+  "unused_active_approval_ids": [],
+  "v1_run_id": "v1-cfee4c8526de45b0",
+  "v2_run_id": "v2-release-20260819-008",
+  "verified_run_files": {
+    "v1": [
+      "data/baseline.sqlite3",
+      "data/tickets_projection.csv",
+      "logs/v1_run.jsonl",
+      "manifest.json",
+      "results/grouped_results.csv",
+      "results/metric_results.csv"
+    ],
+    "v2": [
+      "dashboard/dashboard_data.json",
+      "dashboard/dashboard_manifest.json",
+      "dashboard/index.html",
+      "data/curated_tickets.csv",
+      "data/quarantine/rejected_records.csv",
+      "evidence/curated_metrics.csv",
+      "evidence/curated_metrics.json",
+      "evidence/dq_results.json",
+      "evidence/dq_summary.csv",
+      "evidence/dq_summary.json",
+      "evidence/etl_events.jsonl",
+      "evidence/grouped_metrics.csv",
+      "evidence/row_reconciliation.json",
+      "evidence/source_manifest.json",
+      "evidence/warehouse_validation.json",
+      "manifest.json",
+      "release_manifest.json",
+      "run_manifest.json",
+      "warehouse/noc_insight_warehouse.sqlite"
+    ]
+  }
+}

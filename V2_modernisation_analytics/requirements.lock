@@ -1,0 +1,4 @@
+# Fully resolved runtime dependency record for V2 2.0.0.
+# The executable reference implementation intentionally uses only Python 3.11+
+# standard-library modules. There are therefore no third-party runtime packages.
+

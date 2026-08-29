@@ -1,0 +1,7 @@
+{
+  "schema_id": "noc-insight-runtime-event-v2",
+  "format": "jsonl",
+  "required_fields": ["timestamp_utc", "severity", "event_name", "service", "component", "version_boundary", "v2_run_id", "status"],
+  "forbidden_fields": ["password", "secret", "token", "credential", "connection_string", "raw_record", "free_text_customer_content"],
+  "retention_note": "Runtime evidence is generated per run and normally retained by CI, not committed as operating history."
+}

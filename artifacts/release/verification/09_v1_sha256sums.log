@@ -1,0 +1,6 @@
+check: v1_sha256sums
+evidence_root: artifacts/runs/v1
+evidence_directories: 1
+checksum_entries: 6
+status: PASS
+checksum_file: artifacts/runs/v1/v1-cfee4c8526de45b0/SHA256SUMS

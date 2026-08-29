@@ -1,0 +1,31 @@
+visual_id,page_id,visual_title,visual_type,fields_or_measures,interaction_and_filter_contract,alt_text_or_accessibility,delivery_status,test_id
+VIS-001,P01,Total Tickets,Card,Total Tickets,Responds to all report slicers,Distinct synthetic tickets in current filter,STATIC_BUILD_SPECIFICATION,BI-KPI-001
+VIS-002,P01,Resolved Tickets,Card,Resolved Tickets,Responds to all report slicers,Current Resolved or Closed tickets,STATIC_BUILD_SPECIFICATION,BI-KPI-002
+VIS-003,P01,Current Backlog,Card,Current Backlog,Responds to all report slicers,Current Open or In Progress tickets,STATIC_BUILD_SPECIFICATION,BI-KPI-003
+VIS-004,P01,SLA Compliance,Card,SLA Compliance Rate,Responds to eligible ticket filters,Share of eligible terminal synthetic tickets meeting target,STATIC_BUILD_SPECIFICATION,BI-KPI-004
+VIS-005,P01,Critical and Risk Overview,Clustered bar,Critical Incidents; Risk Incidents; High Impact Incidents,Click filters detail page,Counts under V2 rule version 2.0.0,STATIC_BUILD_SPECIFICATION,BI-KPI-005
+VIS-006,P02,Tickets by Opened Month,Column chart,Opened Month; Total Tickets,Month sorts chronologically and cross-filters,Ticket count by synthetic UTC opened month,STATIC_BUILD_SPECIFICATION,BI-GRP-001
+VIS-007,P02,Tickets by Current Status,Bar chart,Status; Total Tickets,Status uses governed sort and cross-filters,Ticket count by current snapshot status,STATIC_BUILD_SPECIFICATION,BI-GRP-002
+VIS-008,P02,Resolution Bands,Bar chart,Resolution Band; Total Tickets,Sort by Resolution Band Sort: Under 4h; 4 to <12h; 12 to <24h; 24h+; Open / unresolved,Ticket count by governed synthetic resolution-duration band,STATIC_BUILD_SPECIFICATION,BI-GRP-003
+VIS-009,P03,Tickets by Priority,Bar chart,Priority; Total Tickets,P1 to P4 sort and cross-filter,Ticket count by governed priority,STATIC_BUILD_SPECIFICATION,BI-GRP-004
+VIS-010,P03,Severity Distribution,Histogram or banded column,Severity Band; Total Tickets,Sort by Severity Band Sort: Low (0-34); Medium (35-64); High (65-79); Critical (80-100),Ticket count by governed V2 severity band,STATIC_BUILD_SPECIFICATION,BI-GRP-005
+VIS-011,P03,Average Severity,Card,Average Incident Severity,Responds to page/report filters,Mean normalised synthetic severity,STATIC_BUILD_SPECIFICATION,BI-KPI-006
+VIS-012,P04,Tickets by Region,Bar chart,Region; Total Tickets,Cross-filters site and detail,Ticket count by region,STATIC_BUILD_SPECIFICATION,BI-GRP-006
+VIS-013,P04,Tickets by Site,Bar chart,Site; Total Tickets,Cross-filters region and detail,Ticket count by synthetic site label,STATIC_BUILD_SPECIFICATION,BI-GRP-007
+VIS-014,P04,Impact by Region,Combo chart,Region; Total Downtime Minutes; Customers Affected,Secondary axis labelled and units visible,Ticket impact attributes by region,STATIC_BUILD_SPECIFICATION,BI-GRP-008
+VIS-015,P05,Tickets by Product Area,Bar chart,Product Area; Total Tickets,Cross-filters page and detail,Ticket count by governed product area,STATIC_BUILD_SPECIFICATION,BI-GRP-009
+VIS-016,P05,Tickets by Root Cause,Bar chart,Root Cause; Total Tickets,Blank shown as Unconfirmed,Ticket count by synthetic source-labelled root cause,STATIC_BUILD_SPECIFICATION,BI-GRP-010
+VIS-017,P05,Tickets by Owning Team,Bar chart,Owning Team; Total Tickets,Cross-filters page,Ticket count by synthetic team assignment,STATIC_BUILD_SPECIFICATION,BI-GRP-011
+VIS-018,P05,Customer Minutes Impacted,Card,Customer Minutes Impacted,Responds to page filters,Sum of customers affected times downtime minutes,STATIC_BUILD_SPECIFICATION,BI-KPI-007
+VIS-019,P06,Average Resolution,Card,Average Resolution Hours,Eligible terminal tickets only,Mean synthetic resolution duration in hours,STATIC_BUILD_SPECIFICATION,BI-KPI-008
+VIS-020,P06,P50 and P90 Resolution,Two cards,P50 Resolution Hours; P90 Resolution Hours,Eligible terminal tickets only,Median-like and 90th percentile synthetic resolution hours,STATIC_BUILD_SPECIFICATION,BI-KPI-009
+VIS-021,P06,SLA Compliance,Card,SLA Compliance Rate,Eligible denominator displayed in subtitle,Synthetic ticket target compliance,STATIC_BUILD_SPECIFICATION,BI-KPI-010
+VIS-022,P06,SLA by Priority,Matrix,Priority; SLA Eligible Tickets; SLA Met Tickets; SLA Compliance Rate,No subtotal rate summing; explicit measure only,Synthetic SLA counts and rate by priority,STATIC_BUILD_SPECIFICATION,BI-GRP-012
+VIS-023,P07,Risk Indicators,Clustered bar,Critical Incidents; Risk Incidents; High Impact Incidents,No overlap is presented as mutually exclusive,Counts of overlapping governed indicators,STATIC_BUILD_SPECIFICATION,BI-KPI-011
+VIS-024,P07,Security and Data Loss Overlap,Matrix,Security Flag; Data Loss Flag; Total Tickets,Shows all four Boolean combinations,Ticket counts by safety-source flags,STATIC_BUILD_SPECIFICATION,BI-GRP-013
+VIS-025,P07,Risk Detail,Table,Ticket ID; Priority; Product Area; Region; Error Rate; Customers Affected; Critical Flag; Risk Flag; High Impact Flag,Safe whitelisted fields and drill to P08,Governed synthetic ticket indicators,STATIC_BUILD_SPECIFICATION,BI-ROW-001
+VIS-026,P08,Run Identity,Multi-row card,Evidence Run ID; Evidence Source Hash; transformation_version,Does not respond to analytical slicers,Run and source identity for report evidence,STATIC_BUILD_SPECIFICATION,BI-EVD-001
+VIS-027,P08,Data Quality Summary,Table,Rule ID; Severity; Status; Failure Count,No manual PASS values,Machine DQ outcomes for selected run,STATIC_BUILD_SPECIFICATION,BI-EVD-002
+VIS-028,P08,V1-to-V2 Comparison,Table,Rule ID; Status; Observed; Expected; Decision ID,DEFERRED: no M-backed comparison source is defined; do not build until a governed query exists,Intended independent comparison outcomes; currently not supplied,DEFERRED,BI-EVD-003
+VIS-029,P08,Current Limitations,Text box,Governed limitation text,Static text versioned with report,Explains synthetic static-file generation with explicit rebuild and unsupported production features,STATIC_BUILD_SPECIFICATION,BI-EVD-004
+VIS-030,P08,Safe Ticket Detail,Table,Ticket ID; Opened Date; Region; Site; Product Area; Priority; Status; SLA Met; Severity,Receives drill/filter context and supports export only if approved,Synthetic ticket detail without personal data,STATIC_BUILD_SPECIFICATION,BI-ROW-002

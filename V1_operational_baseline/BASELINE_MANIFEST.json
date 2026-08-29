@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "baseline_version": "1.0.0-declared-reconstructed",
+  "baseline_status": "DECLARED_RECONSTRUCTED",
+  "captured_at_utc": "2026-08-18T00:32:48Z",
+  "artifact_type": "human-reviewed-declared-baseline-reference",
+  "audited_source_snapshot_commit": "1b5643fa72e34bde75faa17321728bc232551824",
+  "data_classification": "SYNTHETIC_PUBLIC_TRAINING",
+  "grain": "one row per ticket_id",
+  "canonical_source": {
+    "path": "shared/data/sample/canonical_ticket_snapshot.csv",
+    "sha256": "2cec29afe3bc63f38d852aefd0f5ab2f3f4c4136837e5ca9c33f3308a5ddb257",
+    "expected_rows": 32
+  },
+  "shared_fields": [
+    "ticket_id",
+    "region",
+    "product_area",
+    "priority",
+    "downtime_minutes",
+    "customers_affected"
+  ],
+  "frozen_files": [
+    {"path": "shared/data/contracts/tickets_source.schema.json", "sha256": "8787d7eee73f80fdde871abf1903cbbd7e22f2089f8be817c84a9b1fb9feae87"},
+    {"path": "V1_operational_baseline/sql/schema/001_oltp_schema.sql", "sha256": "d5bb77a5fb05f03904c04aa5347de3bebc12f44c65ceca8f9105d04847672656"},
+    {"path": "V1_operational_baseline/sql/reports/total_tickets.sql", "sha256": "86f0e74af35eddf3148b79da2326f4c0aa4d11b50acc8a40331cabc50406584b"},
+    {"path": "V1_operational_baseline/sql/reports/tickets_by_priority.sql", "sha256": "0f64b0e969b23b945b3f8e13dff7bf6cc470e5bc6dd768d0efd56d2685c58d41"},
+    {"path": "V1_operational_baseline/sql/reports/tickets_by_region.sql", "sha256": "e4286054611ea3be1d3ce06dd4d0938721501ff77da328b4a48f8a8a1fc1d76a"},
+    {"path": "V1_operational_baseline/sql/reports/tickets_by_product.sql", "sha256": "fff0edc7c208367ec510a2f0957abdad3e80c09ecde6bffd1e5e030207912957"},
+    {"path": "V1_operational_baseline/sql/reports/region_priority_summary.sql", "sha256": "365e81c08226544ce6bad411f4eb47d2ef44e14eea9850284a04d361bc8dfea9"},
+    {"path": "V1_operational_baseline/expected_results/metric_results.csv", "sha256": "a2ada9ba1aff5fb3f337218e834dcf130718de8057f67525c90bb92c1dec1f16"},
+    {"path": "V1_operational_baseline/expected_results/grouped_results.csv", "sha256": "69192759e7b0df7611fc41e7829fd00a860a3e25d39c75a8c1d50a176d6b7bc8"},
+    {"path": "V1_operational_baseline/expected_results/tickets_projection.csv", "sha256": "328697e886a8b295082559bd7a73bfda558600a6228498addea4401be6ada372"}
+  ],
+  "claims": {
+    "historically_deployed": false,
+    "production_data": false,
+    "reproducible_reference": true
+  }
+}

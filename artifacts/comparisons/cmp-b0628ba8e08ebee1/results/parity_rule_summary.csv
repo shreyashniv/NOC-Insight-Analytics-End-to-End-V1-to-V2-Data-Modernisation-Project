@@ -1,0 +1,11 @@
+rule_id,severity,description,result_count,pass_count,approved_difference_count,not_applicable_count,fail_count,status,evidence_file
+PAR-001,BLOCKER,"Approved V1 commit, manifest, input and expected-result identity",6,6,0,0,0,PASS,results/par_001.csv
+PAR-002,BLOCKER,Same immutable source cohort or tested cohort bridge,3,3,0,0,0,PASS,results/par_002.csv
+PAR-003,BLOCKER,"Unambiguous ticket grain, key and mapped relationship",10,10,0,0,0,PASS,results/par_003.csv
+PAR-004,BLOCKER,"Source, accepted and rejected population bridge",4,4,0,0,0,PASS,results/par_004.csv
+PAR-005,BLOCKER,Six normalised shared fields agree by safe ticket ID,192,192,0,0,0,PASS,results/par_005.csv
+PAR-006,BLOCKER,Retained KPI values agree within declared tolerance,29,29,0,0,0,PASS,results/par_006.csv
+PAR-007,BLOCKER,Intended corrections have approved decision and both-value evidence,4,4,0,0,0,PASS,results/par_007.csv
+PAR-008,HIGH,Changed classifications have transition matrix and safe affected IDs,13,13,0,0,0,PASS,results/par_008.csv
+PAR-009,BLOCKER,Dashboard pages and measures reconcile to honest inventories,17,13,0,4,0,PASS,results/par_009.csv
+PAR-010,BLOCKER,Every in-scope V1 component has exactly one complete treatment,14,14,0,0,0,PASS,results/par_010.csv

@@ -1,0 +1,43 @@
+group,label,count
+by_priority,P1,8
+by_priority,P2,8
+by_priority,P3,8
+by_priority,P4,8
+by_region,East,8
+by_region,North,8
+by_region,South,8
+by_region,West,8
+by_product_area,Broadband,8
+by_product_area,Cloud,8
+by_product_area,Core Network,8
+by_product_area,Mobile,8
+by_status,Resolved,16
+by_status,Closed,8
+by_status,In Progress,4
+by_status,Open,4
+by_root_cause,Configuration,8
+by_root_cause,Hardware,8
+by_root_cause,Unknown,8
+by_root_cause,Carrier,4
+by_root_cause,Software,4
+by_owning_team,Access Ops,8
+by_owning_team,Cloud Ops,8
+by_owning_team,Core Ops,8
+by_owning_team,Mobile Ops,8
+by_site,EST-01,2
+by_site,EST-02,2
+by_site,EST-03,2
+by_site,EST-04,2
+by_site,NTH-01,2
+by_site,NTH-02,2
+by_site,NTH-03,2
+by_site,NTH-04,2
+by_site,STH-01,2
+by_site,STH-02,2
+by_site,STH-03,2
+by_site,STH-04,2
+by_site,WST-01,2
+by_site,WST-02,2
+by_site,WST-03,2
+by_site,WST-04,2
+by_opened_month,2026-01,32
